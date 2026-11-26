@@ -113,22 +113,6 @@
   },
   {
     "id": "8",
-    "title": "AD Travel Agency",
-    "domain": "adtravelagency.net",
-    "url": "https://adtravelagency.net/",
-    "hosting": "hestia",
-    "template": "wordpress",
-    "category": "Turismo & Viajes",
-    "tags": [
-      "Hestia",
-      "WordPress",
-      "Turismo"
-    ],
-    "description": "Agencia de viajes y paquetes vacacionales.",
-    "thumb": "assets/thumbs/adtravelagency.net.jpg"
-  },
-  {
-    "id": "9",
     "title": "Alma Aquino Ministries",
     "domain": "almaaquinoministries.com",
     "url": "https://almaaquinoministries.com/",
@@ -144,7 +128,7 @@
     "thumb": "assets/thumbs/almaaquinoministries.com.jpg"
   },
   {
-    "id": "10",
+    "id": "9",
     "title": "Seguridad Rápida Sparta",
     "domain": "seguridadrapidasparta.net",
     "url": "https://seguridadrapidasparta.net/",
@@ -160,7 +144,7 @@
     "thumb": "assets/thumbs/seguridadrapidasparta.net.jpg"
   },
   {
-    "id": "11",
+    "id": "10",
     "title": "Believe Body Dreams Spa",
     "domain": "bodydreamsspa.com",
     "url": "https://bodydreamsspa.com/",
@@ -176,7 +160,7 @@
     "thumb": "assets/thumbs/bodydreamsspa.com.jpg"
   },
   {
-    "id": "12",
+    "id": "11",
     "title": "The Green Door Beauty Spa",
     "domain": "thegreendoorbeautyspa.com",
     "url": "https://thegreendoorbeautyspa.com/",
@@ -192,23 +176,7 @@
     "thumb": "assets/thumbs/thegreendoorbeautyspa.com.jpg"
   },
   {
-    "id": "13",
-    "title": "SB Soluciones Integrales",
-    "domain": "sbsolucionesintegrales.com",
-    "url": "https://sbsolucionesintegrales.com/",
-    "hosting": "hestia",
-    "template": "wordpress",
-    "category": "Servicios",
-    "tags": [
-      "Hestia",
-      "WordPress",
-      "Carpintería"
-    ],
-    "description": "Diseño y fabricación de gabinetes y soluciones integrales para el hogar.",
-    "thumb": "assets/thumbs/sbsolucionesintegrales.com.jpg"
-  },
-  {
-    "id": "14",
+    "id": "12",
     "title": "Luxe Occasion Oasis",
     "domain": "luxeoasis.net",
     "url": "https://luxeoasis.net/",
@@ -224,7 +192,7 @@
     "thumb": "assets/thumbs/luxeoasis.net.jpg"
   },
   {
-    "id": "15",
+    "id": "13",
     "title": "Alquiler sin Miedo",
     "domain": "alquilersinmiedo.com",
     "url": "https://alquilersinmiedo.com/",
@@ -240,23 +208,7 @@
     "thumb": "assets/thumbs/alquilersinmiedo.com.jpg"
   },
   {
-    "id": "16",
-    "title": "Iris Print Digital",
-    "domain": "irisprintdigital.com",
-    "url": "https://irisprintdigital.com/",
-    "hosting": "hestia",
-    "template": "wordpress",
-    "category": "E-Commerce",
-    "tags": [
-      "Hestia",
-      "WordPress",
-      "Impresión"
-    ],
-    "description": "Imprenta digital y catálogo de productos personalizados.",
-    "thumb": "assets/thumbs/irisprintdigital.com.jpg"
-  },
-  {
-    "id": "17",
+    "id": "14",
     "title": "Claudio DXN",
     "domain": "claudiodxn.com",
     "url": "https://claudiodxn.com/",
@@ -272,7 +224,7 @@
     "thumb": "assets/thumbs/claudiodxn.com.jpg"
   },
   {
-    "id": "18",
+    "id": "15",
     "title": "Cáceres Mora y Asociados",
     "domain": "caceresmora.com",
     "url": "https://caceresmora.com/",
@@ -288,23 +240,7 @@
     "thumb": "assets/thumbs/caceresmora.com.jpg"
   },
   {
-    "id": "19",
-    "title": "Samuel Luna",
-    "domain": "samuelluna.net",
-    "url": "https://samuelluna.net/",
-    "hosting": "hestia",
-    "template": "wordpress",
-    "category": "Marca Personal",
-    "tags": [
-      "Hestia",
-      "WordPress",
-      "Portafolio"
-    ],
-    "description": "Sitio web oficial y presencia digital personal.",
-    "thumb": "assets/thumbs/samuelluna.net.jpg"
-  },
-  {
-    "id": "20",
+    "id": "16",
     "title": "Touring con Lucy",
     "domain": "touringconlucy.net",
     "url": "https://touringconlucy.net/",
@@ -320,7 +256,7 @@
     "thumb": "assets/thumbs/touringconlucy.net.jpg"
   },
   {
-    "id": "21",
+    "id": "17",
     "title": "Quisqueya Tours",
     "domain": "quisqueyatours.net",
     "url": "https://quisqueyatours.net/",
@@ -336,23 +272,7 @@
     "thumb": null
   },
   {
-    "id": "22",
-    "title": "Destino Gastronómico",
-    "domain": "destinogastronomico.us",
-    "url": "https://destinogastronomico.us/",
-    "hosting": "hestia",
-    "template": "wordpress",
-    "category": "Gastronomía",
-    "tags": [
-      "Hestia",
-      "WordPress",
-      "Gastronomía"
-    ],
-    "description": "Guía culinaria y plataforma de contenido gastronómico.",
-    "thumb": null
-  },
-  {
-    "id": "23",
+    "id": "18",
     "title": "YES! Business Development",
     "domain": "yesbdmultimedia.com",
     "url": "https://yesbdmultimedia.com/",
@@ -368,7 +288,7 @@
     "thumb": "assets/thumbs/yesbdmultimedia.com.jpg"
   },
   {
-    "id": "24",
+    "id": "19",
     "title": "Franfer Auto Atelier",
     "domain": "franferatelier.com",
     "url": "https://franferatelier.com/",
@@ -384,23 +304,7 @@
     "thumb": "assets/thumbs/franferatelier.com.jpg"
   },
   {
-    "id": "25",
-    "title": "Aquafeel App",
-    "domain": "aquafeel.app",
-    "url": "https://aquafeel.app/",
-    "hosting": "hestia",
-    "template": "personalizado",
-    "category": "Web App",
-    "tags": [
-      "Hestia",
-      "Personalizado",
-      "Web App"
-    ],
-    "description": "Aplicación web a medida para el programa de analistas y gestión operativa.",
-    "thumb": "assets/thumbs/aquafeel.app.jpg"
-  },
-  {
-    "id": "26",
+    "id": "20",
     "title": "Bolívar Quiñones",
     "domain": "bolivarq.com",
     "url": "https://bolivarq.com/",
@@ -416,7 +320,7 @@
     "thumb": "assets/thumbs/bolivarq.com.jpg"
   },
   {
-    "id": "27",
+    "id": "21",
     "title": "Dominican Cloud",
     "domain": "dominicancloud.com",
     "url": "https://dominicancloud.com/",
@@ -432,7 +336,7 @@
     "thumb": "assets/thumbs/dominicancloud.com.jpg"
   },
   {
-    "id": "28",
+    "id": "22",
     "title": "NotisDOM",
     "domain": "notisdom.com",
     "url": "https://notisdom.com/",
@@ -448,23 +352,7 @@
     "thumb": "assets/thumbs/notisdom.com.jpg"
   },
   {
-    "id": "29",
-    "title": "All About Shows",
-    "domain": "allaboutshows.com",
-    "url": "https://allaboutshows.com/",
-    "hosting": "externo",
-    "template": "wordpress",
-    "category": "Eventos & Ticketing",
-    "tags": [
-      "Externo",
-      "Hostinger",
-      "WordPress"
-    ],
-    "description": "Plataforma de espectáculos y boletería gestionada en Hostinger delegado.",
-    "thumb": "assets/thumbs/allaboutshows.com.jpg"
-  },
-  {
-    "id": "30",
+    "id": "23",
     "title": "Elsi Intimate",
     "domain": "elsiintimate.com",
     "url": "https://elsiintimate.com/",
