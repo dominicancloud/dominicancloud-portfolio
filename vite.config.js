@@ -1,7 +1,7 @@
 import { defineConfig } from 'vite'
 
 export default defineConfig({
-  base: '/portfolio/',
+  base: '/dominicancloud-portfolio/',
   build: {
     outDir: 'dist',
     assetsDir: 'assets'

@@ -1,68 +1,95 @@
 document.addEventListener('DOMContentLoaded', async () => {
   const grid = document.getElementById('proyectos-grid');
+  const countEl = document.getElementById('proyectos-count');
+  const searchInput = document.getElementById('proyectos-search');
   if (!grid) return;
 
-  // Load projects from JSON
   let projects = [];
   try {
     const res = await fetch('data/projects.json');
+    if (!res.ok) throw new Error('HTTP ' + res.status);
     projects = await res.json();
   } catch (e) {
     console.error('Error loading projects:', e);
-    // Fallback projects
-    projects = [
-      { id: '1', title: 'Dominican Cloud', url: 'https://www.dominicancloud.com/', domain: 'dominicancloud.com', template: 'wordpress', tags: ['Hestia', 'WordPress'] }
-    ];
+    grid.innerHTML = '<p class="empty-msg">No se pudo cargar el catálogo de proyectos.</p>';
+    return;
   }
 
+  const ESC_MAP = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
   function esc(s) {
-    return String(s).replace(/[&<>"']/g, (c) => ({'&':'&','<':'<','>':'>','"':'"',"'":'''}[c]));
+    return String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ESC_MAP[c]);
   }
 
   function createCard(p) {
-    const tagClass = p.tags.includes('Externo') ? 'tag-hosting-externo' : 'tag-hosting-hestia';
-    const tagHtml = p.tags.map((t) => '<span class="tag ' + tagClass + '">' + esc(t) + '</span>').join('');
-    const thumbBg = p.template === 'wordpress' ? 'linear-gradient(135deg, #232F3E, #1A2634)' : 'linear-gradient(135deg, #1e293b, #0f172a)';
+    const isExterno = p.hosting === 'externo' || (p.tags || []).includes('Externo');
+    const hostClass = isExterno ? 'tag-hosting-externo' : 'tag-hosting-hestia';
+    const tagHtml = (p.tags || []).map((t, idx) => {
+      const cls = idx === 0 ? hostClass : '';
+      return '<span class="tag ' + cls + '">' + esc(t) + '</span>';
+    }).join('');
+
+    const thumbHtml = p.thumb
+      ? '<img src="' + esc(p.thumb) + '" alt="Vista previa de ' + esc(p.title) + '" loading="lazy" decoding="async" onerror="this.parentElement.classList.add(\'no-thumb\');this.remove();" />'
+      : '<span class="proj-fallback-label">' + esc(p.domain) + '</span>';
+
     return [
-      '<article class="proj-card" data-tags="' + esc(p.tags.join(',')) + '">',
-      '  <div class="proj-thumb" style="background: ' + thumbBg + ';"><span class="proj-icon">&#127760;</span></div>',
+      '<article class="proj-card" data-hosting="' + esc(p.hosting) + '" data-template="' + esc(p.template) + '">',
+      '  <a href="' + esc(p.url) + '" class="proj-thumb ' + (p.thumb ? '' : 'no-thumb') + '" target="_blank" rel="noopener noreferrer" aria-label="Abrir ' + esc(p.title) + '">',
+      '    ' + thumbHtml,
+      '    <span class="proj-badge">' + esc(p.category || 'Web') + '</span>',
+      '  </a>',
       '  <div class="proj-body">',
       '    <h3 class="proj-title">' + esc(p.title) + '</h3>',
       '    <p class="proj-domain">' + esc(p.domain) + '</p>',
-      '    <p class="proj-desc">' + esc(p.description || p.tags.join(', ')) + '</p>',
-      '    <a href="' + esc(p.url) + '" class="proj-link" target="_blank" rel="noopener">Ver sitio &rarr;</a>',
+      '    <p class="proj-desc">' + esc(p.description || '') + '</p>',
+      '    <div class="proj-tags">' + tagHtml + '</div>',
+      '    <a href="' + esc(p.url) + '" class="proj-link" target="_blank" rel="noopener noreferrer">Visitar sitio &rarr;</a>',
       '  </div>',
-      '  <div class="proj-tags">' + tagHtml + '</div>',
       '</article>'
-    ].join('');
+    ].join('\n');
   }
 
-  function renderProjects() {
-    grid.innerHTML = projects.map(createCard).join('');
-    setupFilters();
+  let activeFilter = 'todos';
+  let searchQuery = '';
+
+  function matches(p) {
+    if (activeFilter === 'hestia' && p.hosting !== 'hestia') return false;
+    if (activeFilter === 'externo' && p.hosting !== 'externo') return false;
+    if (activeFilter === 'wordpress' && p.template !== 'wordpress') return false;
+    if (activeFilter === 'personalizado' && p.template !== 'personalizado') return false;
+    if (searchQuery) {
+      const hay = [p.title, p.domain, p.category, p.description, ...(p.tags || [])].join(' ').toLowerCase();
+      if (!hay.includes(searchQuery)) return false;
+    }
+    return true;
   }
 
-  function setupFilters() {
-    const filterBtns = document.querySelectorAll('.filter-btn');
-    filterBtns.forEach((btn) => {
-      btn.addEventListener('click', () => {
-        filterBtns.forEach((b) => b.classList.remove('active'));
-        btn.classList.add('active');
-        const filter = btn.dataset.filter;
-        grid.querySelectorAll('.proj-card').forEach((card) => {
-          const tags = card.dataset.tags ? card.dataset.tags.split(',') : [];
-          const isHestia = tags.includes('Hestia');
-          const isExterno = tags.includes('Externo');
-          const isWordPress = tags.includes('WordPress');
-          const isPersonalizado = !isHestia && !isExterno;
-          let show = true;
-          if (filter === 'hestia') show = isHestia;
-          else if (filter === 'externo') show = isExterno;
-          else if (filter === 'wordpress') show = isWordPress;
-          else if (filter === 'personalizado') show = isPersonalizado;
-          card.style.display = show ? '' : 'none';
-        });
-      });
+  function render() {
+    const filtered = projects.filter(matches);
+    if (countEl) {
+      countEl.textContent = 'Mostrando ' + filtered.length + ' de ' + projects.length + ' proyectos';
+    }
+    if (!filtered.length) {
+      grid.innerHTML = '<p class="empty-msg">No hay proyectos que coincidan con el filtro seleccionado.</p>';
+      return;
+    }
+    grid.innerHTML = filtered.map(createCard).join('\n');
+  }
+
+  const filterBtns = document.querySelectorAll('.filter-btn');
+  filterBtns.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      filterBtns.forEach((b) => b.classList.remove('active'));
+      btn.classList.add('active');
+      activeFilter = btn.dataset.filter || 'todos';
+      render();
+    });
+  });
+
+  if (searchInput) {
+    searchInput.addEventListener('input', (e) => {
+      searchQuery = String(e.target.value || '').trim().toLowerCase();
+      render();
     });
   }
 
@@ -75,5 +102,5 @@ document.addEventListener('DOMContentLoaded', async () => {
     });
   }
 
-  renderProjects();
+  render();
 });

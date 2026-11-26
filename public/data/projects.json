@@ -2,181 +2,481 @@
   {
     "id": "1",
     "title": "Periódico La Taza",
-    "url": "https://www.periodicolataza.com/",
     "domain": "periodicolataza.com",
+    "url": "https://periodicolataza.com/",
+    "hosting": "hestia",
     "template": "wordpress",
-    "tags": ["Hestia", "WordPress"],
-    "description": "Periódico digital para Félix Jiménez Campusano"
+    "category": "Medios & Noticias",
+    "tags": [
+      "Hestia",
+      "WordPress",
+      "Medios"
+    ],
+    "description": "Periódico digital de alto tráfico con publicación automatizada y optimización SEO.",
+    "thumb": "assets/thumbs/periodicolataza.com.jpg"
   },
   {
     "id": "2",
     "title": "Rivas Travel",
-    "url": "https://www.rivastravel.com/",
     "domain": "rivastravel.com",
+    "url": "https://rivastravel.com/",
+    "hosting": "hestia",
     "template": "wordpress",
-    "tags": ["Hestia", "WordPress"],
-    "description": "Agencia de viajes y turismo"
+    "category": "Turismo & Viajes",
+    "tags": [
+      "Hestia",
+      "WordPress",
+      "Turismo"
+    ],
+    "description": "Agencia de viajes en Nueva York operando desde 1979.",
+    "thumb": "assets/thumbs/rivastravel.com.jpg"
   },
   {
     "id": "3",
-    "title": "Rivas Brokerage",
-    "url": "https://www.rivasbrokerage.com/",
+    "title": "Rivas Brokerage Corp.",
     "domain": "rivasbrokerage.com",
+    "url": "https://rivasbrokerage.com/",
+    "hosting": "hestia",
     "template": "wordpress",
-    "tags": ["Hestia", "WordPress"],
-    "description": "Servicios de brokerage y seguros"
+    "category": "Finanzas & Seguros",
+    "tags": [
+      "Hestia",
+      "WordPress",
+      "Finanzas"
+    ],
+    "description": "Portal corporativo de seguros, negocios e impuestos en NYC.",
+    "thumb": "assets/thumbs/rivasbrokerage.com.jpg"
   },
   {
     "id": "4",
-    "title": "David Rivas Online",
-    "url": "https://www.davidrivas.online/",
-    "domain": "davidrivas.online",
+    "title": "Rivas Tax & Business Services",
+    "domain": "rivastaxbus.com",
+    "url": "https://rivastaxbus.com/",
+    "hosting": "hestia",
     "template": "wordpress",
-    "tags": ["Hestia", "WordPress"],
-    "description": "Sitio personal/profesional de David Rivas"
+    "category": "Finanzas & Seguros",
+    "tags": [
+      "Hestia",
+      "WordPress",
+      "Impuestos"
+    ],
+    "description": "Servicios contables, preparación de impuestos y asesoría empresarial.",
+    "thumb": "assets/thumbs/rivastaxbus.com.jpg"
   },
   {
     "id": "5",
-    "title": "Rivas Tax Bus",
-    "url": "https://www.rivastaxbus.com/",
-    "domain": "rivastaxbus.com",
+    "title": "David Rivas — Consultor",
+    "domain": "davidrivas.online",
+    "url": "https://davidrivas.online/",
+    "hosting": "hestia",
     "template": "wordpress",
-    "tags": ["Hestia", "WordPress"],
-    "description": "Servicios de transporte y taxibus"
+    "category": "Marca Personal",
+    "tags": [
+      "Hestia",
+      "WordPress",
+      "Consultoría"
+    ],
+    "description": "Sitio profesional de marca personal para consultoría fiscal y empresarial.",
+    "thumb": "assets/thumbs/davidrivas.online.jpg"
   },
   {
     "id": "6",
     "title": "Cafetería Serie 54",
-    "url": "https://www.cafeteriaserie54.com/",
     "domain": "cafeteriaserie54.com",
+    "url": "https://cafeteriaserie54.com/",
+    "hosting": "hestia",
     "template": "wordpress",
-    "tags": ["Hestia", "WordPress"],
-    "description": "Cafetería de Víctor Lulo"
+    "category": "Gastronomía",
+    "tags": [
+      "Hestia",
+      "WordPress",
+      "Gastronomía"
+    ],
+    "description": "Presencia digital y catálogo para cafetería y restaurante.",
+    "thumb": "assets/thumbs/cafeteriaserie54.com.jpg"
   },
   {
     "id": "7",
     "title": "Magic Jewels",
-    "url": "https://www.magicjewels.net/",
     "domain": "magicjewels.net",
+    "url": "https://magicjewels.net/",
+    "hosting": "hestia",
     "template": "wordpress",
-    "tags": ["Hestia", "WordPress"],
-    "description": "Joyería de Arianny Pantaleon"
+    "category": "E-Commerce",
+    "tags": [
+      "Hestia",
+      "WordPress",
+      "E-Commerce"
+    ],
+    "description": "Tienda online de joyería artesanal brasileña.",
+    "thumb": "assets/thumbs/magicjewels.net.jpg"
   },
   {
     "id": "8",
     "title": "AD Travel Agency",
-    "url": "https://www.adtravelagency.net/",
     "domain": "adtravelagency.net",
+    "url": "https://adtravelagency.net/",
+    "hosting": "hestia",
     "template": "wordpress",
-    "tags": ["Hestia", "WordPress"],
-    "description": "Agencia de viajes de Arianny Pantaleon"
+    "category": "Turismo & Viajes",
+    "tags": [
+      "Hestia",
+      "WordPress",
+      "Turismo"
+    ],
+    "description": "Agencia de viajes y paquetes vacacionales.",
+    "thumb": "assets/thumbs/adtravelagency.net.jpg"
   },
   {
     "id": "9",
     "title": "Alma Aquino Ministries",
-    "url": "https://www.almaaquinoministries.com/",
     "domain": "almaaquinoministries.com",
+    "url": "https://almaaquinoministries.com/",
+    "hosting": "hestia",
     "template": "wordpress",
-    "tags": ["Hestia", "WordPress"],
-    "description": "Ministerio religioso migrado desde Hostinger"
+    "category": "Organización",
+    "tags": [
+      "Hestia",
+      "WordPress",
+      "Ministerio"
+    ],
+    "description": "Portal de ministerio y eventos migrado con cero caída desde Hostinger a Hestia.",
+    "thumb": "assets/thumbs/almaaquinoministries.com.jpg"
   },
   {
     "id": "10",
     "title": "Seguridad Rápida Sparta",
-    "url": "https://www.seguridadrapidasparta.net/",
     "domain": "seguridadrapidasparta.net",
+    "url": "https://seguridadrapidasparta.net/",
+    "hosting": "hestia",
     "template": "wordpress",
-    "tags": ["Hestia", "WordPress"],
-    "description": "Empresa de seguridad de Raúl Mendoza"
+    "category": "Servicios",
+    "tags": [
+      "Hestia",
+      "WordPress",
+      "Seguridad"
+    ],
+    "description": "Sitio corporativo de servicios de seguridad privada y vigilancia.",
+    "thumb": "assets/thumbs/seguridadrapidasparta.net.jpg"
   },
   {
     "id": "11",
-    "title": "Body Dreams Spa",
-    "url": "https://www.bodydreamsspa.com/",
+    "title": "Believe Body Dreams Spa",
     "domain": "bodydreamsspa.com",
+    "url": "https://bodydreamsspa.com/",
+    "hosting": "hestia",
     "template": "wordpress",
-    "tags": ["Hestia", "WordPress"],
-    "description": "Spa de Julia Gómez"
+    "category": "Salud & Belleza",
+    "tags": [
+      "Hestia",
+      "WordPress",
+      "Spa"
+    ],
+    "description": "Web de estética, tratamientos corporales y reservas de citas.",
+    "thumb": "assets/thumbs/bodydreamsspa.com.jpg"
   },
   {
     "id": "12",
-    "title": "SB Soluciones Integrales",
-    "url": "https://www.sbsolucionesintegrales.com/",
-    "domain": "sbsolucionesintegrales.com",
+    "title": "The Green Door Beauty Spa",
+    "domain": "thegreendoorbeautyspa.com",
+    "url": "https://thegreendoorbeautyspa.com/",
+    "hosting": "hestia",
     "template": "wordpress",
-    "tags": ["Hestia", "WordPress"],
-    "description": "Gavinetes y soluciones de Gregorio Santos"
+    "category": "Salud & Belleza",
+    "tags": [
+      "Hestia",
+      "WordPress",
+      "Spa"
+    ],
+    "description": "Salón de belleza y spa con catálogo de tratamientos.",
+    "thumb": "assets/thumbs/thegreendoorbeautyspa.com.jpg"
   },
   {
     "id": "13",
-    "title": "Touring con Lucy",
-    "url": "https://www.touringconlucy.net/",
-    "domain": "touringconlucy.net",
+    "title": "SB Soluciones Integrales",
+    "domain": "sbsolucionesintegrales.com",
+    "url": "https://sbsolucionesintegrales.com/",
+    "hosting": "hestia",
     "template": "wordpress",
-    "tags": ["Hestia", "WordPress"],
-    "description": "Tours guiados por Lucien Echavarria"
+    "category": "Servicios",
+    "tags": [
+      "Hestia",
+      "WordPress",
+      "Carpintería"
+    ],
+    "description": "Diseño y fabricación de gabinetes y soluciones integrales para el hogar.",
+    "thumb": "assets/thumbs/sbsolucionesintegrales.com.jpg"
   },
   {
     "id": "14",
-    "title": "Tour con Lucy",
-    "url": "https://www.tourconlucy.com/",
-    "domain": "tourconlucy.com",
+    "title": "Luxe Occasion Oasis",
+    "domain": "luxeoasis.net",
+    "url": "https://luxeoasis.net/",
+    "hosting": "hestia",
     "template": "wordpress",
-    "tags": ["Hestia", "WordPress"],
-    "description": "Sitio complementario de tours"
+    "category": "Eventos",
+    "tags": [
+      "Hestia",
+      "WordPress",
+      "Eventos"
+    ],
+    "description": "Planificación y decoración de eventos y ocasiones especiales.",
+    "thumb": "assets/thumbs/luxeoasis.net.jpg"
   },
   {
     "id": "15",
-    "title": "Yes BD Multimedia",
-    "url": "https://www.yesbdmultimedia.com/",
-    "domain": "yesbdmultimedia.com",
+    "title": "Alquiler sin Miedo",
+    "domain": "alquilersinmiedo.com",
+    "url": "https://alquilersinmiedo.com/",
+    "hosting": "hestia",
     "template": "wordpress",
-    "tags": ["Hestia", "WordPress"],
-    "description": "Multimedia de Yesenia Toribio"
+    "category": "Inmobiliaria",
+    "tags": [
+      "Hestia",
+      "WordPress",
+      "Inmobiliaria"
+    ],
+    "description": "Plataforma de garantía de impago de alquiler y protección para propietarios.",
+    "thumb": "assets/thumbs/alquilersinmiedo.com.jpg"
   },
   {
     "id": "16",
-    "title": "Franfer Atelier",
-    "url": "https://www.franferatelier.com/",
-    "domain": "franferatelier.com",
+    "title": "Iris Print Digital",
+    "domain": "irisprintdigital.com",
+    "url": "https://irisprintdigital.com/",
+    "hosting": "hestia",
     "template": "wordpress",
-    "tags": ["Hestia", "WordPress"],
-    "description": "Atelier de moda"
+    "category": "E-Commerce",
+    "tags": [
+      "Hestia",
+      "WordPress",
+      "Impresión"
+    ],
+    "description": "Imprenta digital y catálogo de productos personalizados.",
+    "thumb": "assets/thumbs/irisprintdigital.com.jpg"
   },
   {
     "id": "17",
-    "title": "BolivarQ",
-    "url": "https://www.bolivarq.com/",
-    "domain": "bolivarq.com",
+    "title": "Claudio DXN",
+    "domain": "claudiodxn.com",
+    "url": "https://claudiodxn.com/",
+    "hosting": "hestia",
     "template": "wordpress",
-    "tags": ["Hestia", "WordPress"],
-    "description": "Sitio personal de Bolívar Quiñones"
+    "category": "Salud & Bienestar",
+    "tags": [
+      "Hestia",
+      "WordPress",
+      "Bienestar"
+    ],
+    "description": "Catálogo de productos naturales y bienestar DXN.",
+    "thumb": "assets/thumbs/claudiodxn.com.jpg"
   },
   {
     "id": "18",
-    "title": "Dominican Cloud",
-    "url": "https://www.dominicancloud.com/",
-    "domain": "dominicancloud.com",
+    "title": "Cáceres Mora y Asociados",
+    "domain": "caceresmora.com",
+    "url": "https://caceresmora.com/",
+    "hosting": "hestia",
     "template": "wordpress",
-    "tags": ["Hestia", "WordPress", "Interno"],
-    "description": "Web corporativa principal"
+    "category": "Legal & Corporativo",
+    "tags": [
+      "Hestia",
+      "WordPress",
+      "Firma Legal"
+    ],
+    "description": "Firma de abogados y asesoría jurídica corporativa.",
+    "thumb": "assets/thumbs/caceresmora.com.jpg"
   },
   {
     "id": "19",
-    "title": "NotisDOM",
-    "url": "https://notisdom.com/",
-    "domain": "notisdom.com",
+    "title": "Samuel Luna",
+    "domain": "samuelluna.net",
+    "url": "https://samuelluna.net/",
+    "hosting": "hestia",
     "template": "wordpress",
-    "tags": ["Externo", "Hostinger", "WordPress"],
-    "description": "Periódico digital de Puro Fajardo (Hostinger delegado)"
+    "category": "Marca Personal",
+    "tags": [
+      "Hestia",
+      "WordPress",
+      "Portafolio"
+    ],
+    "description": "Sitio web oficial y presencia digital personal.",
+    "thumb": "assets/thumbs/samuelluna.net.jpg"
   },
   {
     "id": "20",
-    "title": "All About Shows",
-    "url": "https://allaboutshows.com/",
-    "domain": "allaboutshows.com",
+    "title": "Touring con Lucy",
+    "domain": "touringconlucy.net",
+    "url": "https://touringconlucy.net/",
+    "hosting": "hestia",
     "template": "wordpress",
-    "tags": ["Externo", "Hostinger", "WordPress"],
-    "description": "Entretenimiento y shows de Robert Jiménez (Hostinger delegado)"
+    "category": "Turismo & Viajes",
+    "tags": [
+      "Hestia",
+      "WordPress",
+      "Turismo"
+    ],
+    "description": "Destinos, agentes de viajes y experiencias turísticas guiadas.",
+    "thumb": "assets/thumbs/touringconlucy.net.jpg"
+  },
+  {
+    "id": "21",
+    "title": "Quisqueya Tours",
+    "domain": "quisqueyatours.net",
+    "url": "https://quisqueyatours.net/",
+    "hosting": "hestia",
+    "template": "wordpress",
+    "category": "Turismo & Viajes",
+    "tags": [
+      "Hestia",
+      "WordPress",
+      "Turismo"
+    ],
+    "description": "Excursiones y experiencias turísticas en República Dominicana.",
+    "thumb": null
+  },
+  {
+    "id": "22",
+    "title": "Destino Gastronómico",
+    "domain": "destinogastronomico.us",
+    "url": "https://destinogastronomico.us/",
+    "hosting": "hestia",
+    "template": "wordpress",
+    "category": "Gastronomía",
+    "tags": [
+      "Hestia",
+      "WordPress",
+      "Gastronomía"
+    ],
+    "description": "Guía culinaria y plataforma de contenido gastronómico.",
+    "thumb": null
+  },
+  {
+    "id": "23",
+    "title": "YES! Business Development",
+    "domain": "yesbdmultimedia.com",
+    "url": "https://yesbdmultimedia.com/",
+    "hosting": "hestia",
+    "template": "wordpress",
+    "category": "Marketing",
+    "tags": [
+      "Hestia",
+      "WordPress",
+      "Marketing"
+    ],
+    "description": "Agencia de marketing, promociones y producción multimedia.",
+    "thumb": "assets/thumbs/yesbdmultimedia.com.jpg"
+  },
+  {
+    "id": "24",
+    "title": "Franfer Auto Atelier",
+    "domain": "franferatelier.com",
+    "url": "https://franferatelier.com/",
+    "hosting": "hestia",
+    "template": "wordpress",
+    "category": "Automotriz",
+    "tags": [
+      "Hestia",
+      "WordPress",
+      "Automotriz"
+    ],
+    "description": "Personalización, arte y diseño automotriz de alto nivel.",
+    "thumb": "assets/thumbs/franferatelier.com.jpg"
+  },
+  {
+    "id": "25",
+    "title": "Aquafeel App",
+    "domain": "aquafeel.app",
+    "url": "https://aquafeel.app/",
+    "hosting": "hestia",
+    "template": "personalizado",
+    "category": "Web App",
+    "tags": [
+      "Hestia",
+      "Personalizado",
+      "Web App"
+    ],
+    "description": "Aplicación web a medida para el programa de analistas y gestión operativa.",
+    "thumb": "assets/thumbs/aquafeel.app.jpg"
+  },
+  {
+    "id": "26",
+    "title": "Bolívar Quiñones",
+    "domain": "bolivarq.com",
+    "url": "https://bolivarq.com/",
+    "hosting": "hestia",
+    "template": "wordpress",
+    "category": "Marca Personal",
+    "tags": [
+      "Hestia",
+      "WordPress",
+      "Marca Personal"
+    ],
+    "description": "Sitio web personal y trayectoria profesional de Bolívar Quiñones.",
+    "thumb": "assets/thumbs/bolivarq.com.jpg"
+  },
+  {
+    "id": "27",
+    "title": "Dominican Cloud",
+    "domain": "dominicancloud.com",
+    "url": "https://dominicancloud.com/",
+    "hosting": "hestia",
+    "template": "wordpress",
+    "category": "Tecnología & Cloud",
+    "tags": [
+      "Hestia",
+      "WordPress",
+      "Cloud"
+    ],
+    "description": "Plataforma principal de hosting administrado, desarrollo web e IA.",
+    "thumb": "assets/thumbs/dominicancloud.com.jpg"
+  },
+  {
+    "id": "28",
+    "title": "NotisDOM",
+    "domain": "notisdom.com",
+    "url": "https://notisdom.com/",
+    "hosting": "externo",
+    "template": "wordpress",
+    "category": "Medios & Noticias",
+    "tags": [
+      "Externo",
+      "Hostinger",
+      "WordPress"
+    ],
+    "description": "Periódico digital administrado y optimizado en Hostinger delegado por el cliente.",
+    "thumb": "assets/thumbs/notisdom.com.jpg"
+  },
+  {
+    "id": "29",
+    "title": "All About Shows",
+    "domain": "allaboutshows.com",
+    "url": "https://allaboutshows.com/",
+    "hosting": "externo",
+    "template": "wordpress",
+    "category": "Eventos & Ticketing",
+    "tags": [
+      "Externo",
+      "Hostinger",
+      "WordPress"
+    ],
+    "description": "Plataforma de espectáculos y boletería gestionada en Hostinger delegado.",
+    "thumb": "assets/thumbs/allaboutshows.com.jpg"
+  },
+  {
+    "id": "30",
+    "title": "Elsi Intimate",
+    "domain": "elsiintimate.com",
+    "url": "https://elsiintimate.com/",
+    "hosting": "externo",
+    "template": "personalizado",
+    "category": "E-Commerce",
+    "tags": [
+      "Externo",
+      "Delegado",
+      "E-Commerce"
+    ],
+    "description": "Tienda online de moda íntima y fajas administrada para cliente externo.",
+    "thumb": "assets/thumbs/elsiintimate.com.jpg"
   }
 ]

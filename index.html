@@ -4,15 +4,15 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Portafolio | Dominican Cloud — Diseño y Desarrollo Web</title>
-  <meta name="description" content="Catálogo público de sitios web diseñados y desarrollados por Dominican Cloud. Trabajos para clientes en Hestia y Hostinger, muestra de habilidades y capacidades." />
-  <meta name="keywords" content="diseño web, desarrollo web, WordPress, portafolio, Dominican Cloud, clientes, sitios web" />
+  <meta name="description" content="Catálogo público de 30 sitios web diseñados, desarrollados y administrados por Dominican Cloud en Hestia VPS y Hostinger delegado." />
+  <meta name="keywords" content="diseño web, desarrollo web, WordPress, portafolio, Dominican Cloud, Hestia, Hostinger, República Dominicana" />
   <link rel="preload" href="assets/styles.css" as="style" />
   <link rel="stylesheet" href="assets/styles.css" />
 </head>
 <body>
   <header class="site-header">
     <div class="container header-inner">
-      <a href="#" class="brand" aria-label="Dominican Cloud — Inicio">
+      <a href="#inicio" class="brand" aria-label="Dominican Cloud — Inicio">
         <span class="brand-mark">DC</span>
         <span class="brand-name">Dominican Cloud</span>
       </a>
@@ -24,7 +24,6 @@
           <li><a href="#inicio" class="nav-link active">Inicio</a></li>
           <li><a href="#proyectos" class="nav-link">Proyectos</a></li>
           <li><a href="#servicios" class="nav-link">Servicios</a></li>
-          <li><a href="#clientes" class="nav-link">Clientes</a></li>
           <li><a href="#contacto" class="nav-link">Contacto</a></li>
         </ul>
       </nav>
@@ -36,33 +35,71 @@
       <div class="container hero-inner">
         <div class="hero-content">
           <h1 class="hero-title">Tu negocio merece una web que vende.</h1>
-          <p class="hero-sub">Somos Dominican Cloud. Diseñamos y desarrollamos sitios web profesionales para clientes en República Dominicana y todo el mundo. Este es nuestro catálogo de trabajos reales.</p>
+          <p class="hero-sub">Somos Dominican Cloud. Diseñamos, desarrollamos y administramos sitios web profesionales para clientes en República Dominicana, Estados Unidos y el mundo. Este es nuestro catálogo público de trabajos reales en producción.</p>
           <div class="hero-stats">
-            <div class="stat"><span class="stat-number">27+</span><span class="stat-label">Sitios en Hestia</span></div>
-            <div class="stat"><span class="stat-number">40+</span><span class="stat-label">Dominios gestionados</span></div>
-            <div class="stat"><span class="stat-number">WordPress</span><span class="stat-label">+ desarrollo a medida</span></div>
+            <div class="stat"><span class="stat-number">30</span><span class="stat-label">Sitios en catálogo</span></div>
+            <div class="stat"><span class="stat-number">27</span><span class="stat-label">Alojados en Hestia VPS</span></div>
+            <div class="stat"><span class="stat-number">3</span><span class="stat-label">Delegados en Hostinger / Externo</span></div>
           </div>
-          <a href="#proyectos" class="btn btn-primary">Ver proyectos</a>
-          <a href="#contacto" class="btn btn-outline">Contratarme</a>
+          <a href="#proyectos" class="btn btn-primary">Ver catálogo</a>
+          <a href="#contacto" class="btn btn-outline">Contactar</a>
         </div>
       </div>
     </section>
 
     <section id="proyectos" class="proyectos">
       <div class="container">
-        <h2 class="section-title">Nuestros proyectos</h2>
-        <p class="section-sub">Sitios web diseñados y desarrollados para clientes. Algunos están alojados en nuestro panel Hestia; otros son delegados por los clientes (Hostinger, etc.).</p>
+        <h2 class="section-title">Catálogo de proyectos</h2>
+        <p class="section-sub">Sitios web activos construidos y gestionados para clientes reales: tanto en nuestra infraestructura Hestia (VPS propio) como en cuentas delegadas por clientes en Hostinger y plataformas externas.</p>
 
-        <div class="filters" role="group" aria-label="Filtrar proyectos">
-          <button class="filter-btn active" data-filter="todos">Todos</button>
-          <button class="filter-btn" data-filter="hestia">Hestia (VPS propio)</button>
-          <button class="filter-btn" data-filter="externo">Externo / Delegado</button>
-          <button class="filter-btn" data-filter="wordpress">WordPress</button>
-          <button class="filter-btn" data-filter="personalizado">Personalizado</button>
+        <div class="catalog-toolbar">
+          <div class="filters" role="group" aria-label="Filtrar proyectos">
+            <button class="filter-btn active" data-filter="todos">Todos (30)</button>
+            <button class="filter-btn" data-filter="hestia">Hestia VPS (27)</button>
+            <button class="filter-btn" data-filter="externo">Hostinger / Externo (3)</button>
+            <button class="filter-btn" data-filter="wordpress">WordPress</button>
+            <button class="filter-btn" data-filter="personalizado">Personalizado / Web App</button>
+          </div>
+          <div class="search-wrap">
+            <input type="search" id="proyectos-search" class="search-input" placeholder="Buscar por nombre, dominio o industria..." aria-label="Buscar proyectos" />
+          </div>
         </div>
 
-        <div class="grid" id="proyectos-grid">
-          <!-- Proyectos inyectados por JS -->
+        <p id="proyectos-count" class="projects-count">Cargando proyectos...</p>
+
+        <div class="grid" id="proyectos-grid"></div>
+      </div>
+    </section>
+
+    <section id="servicios" class="servicios">
+      <div class="container">
+        <h2 class="section-title">Capacidades técnicas</h2>
+        <p class="section-sub">Más allá del diseño visual: infraestructura, velocidad, SEO y operación continua.</p>
+        <div class="services-grid">
+          <div class="service-card">
+            <h3>Diseño y Desarrollo WordPress</h3>
+            <p>Sitios corporativos, periódicos digitales, tiendas WooCommerce y páginas de servicios optimizadas para conversión.</p>
+          </div>
+          <div class="service-card">
+            <h3>Aplicaciones Web a Medida</h3>
+            <p>Desarrollo full-stack, paneles operativos, automatizaciones con IA y despliegue en contenedores seguros.</p>
+          </div>
+          <div class="service-card">
+            <h3>Hosting Administrado &amp; Migraciones</h3>
+            <p>Administración de servidores VPS con Hestia CP, SSL automático, copias de seguridad y migraciones sin tiempo de caída desde Hostinger u otros proveedores.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" class="contacto">
+      <div class="container contacto-inner">
+        <h2 class="section-title">¿Listo para tu próximo proyecto?</h2>
+        <p class="section-sub">Hablemos sobre tu sitio web, migración o aplicación a medida.</p>
+        <div class="contacto-actions">
+          <a href="https://dominicancloud.com/" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Visitar DominicanCloud.com</a>
+          <a href="mailto:dominicancloud@gmail.com" class="btn btn-outline">dominicancloud@gmail.com</a>
+          <a href="https://github.com/dominicancloud" class="btn btn-outline" target="_blank" rel="noopener noreferrer">GitHub</a>
         </div>
       </div>
     </section>
@@ -76,9 +113,9 @@
       </div>
       <p class="footer-copy">&copy; 2026 Dominican Cloud. Portafolio público de trabajos realizados para clientes.</p>
       <div class="footer-social">
-        <a href="#" aria-label="WhatsApp">📱 WhatsApp</a>
-        <a href="#" aria-label="Email">✉️ Email</a>
-        <a href="#" aria-label="GitHub">🐙 GitHub</a>
+        <a href="https://dominicancloud.com/" target="_blank" rel="noopener noreferrer">Web</a>
+        <a href="mailto:dominicancloud@gmail.com">Email</a>
+        <a href="https://github.com/dominicancloud" target="_blank" rel="noopener noreferrer">GitHub</a>
       </div>
     </div>
   </footer>
