@@ -8,6 +8,8 @@ document.addEventListener('DOMContentLoaded', async () => {
   const I18N = {
     es: {
       'meta.title': 'Portafolio | Dominican Cloud — Diseño y Desarrollo Web',
+      'brand.sub': 'Diseño · Web · IA', 'logo.caption': 'Web · SEO · Inteligencia Artificial',
+      'trust.seo': 'SEO técnico', 'trust.agents': 'Agentes de IA',
       'nav.home': 'Inicio', 'nav.projects': 'Proyectos', 'nav.services': 'Servicios', 'nav.machinery': 'Maquinaria', 'nav.resume': 'Currículum', 'nav.contact': 'Contacto',
       'hero.eyebrow': 'Bolívar Quiñones · Fundador de Dominican Cloud',
       'hero.title': 'Tu negocio merece una <span class="grad">web que vende.</span>',
@@ -44,6 +46,8 @@ document.addEventListener('DOMContentLoaded', async () => {
     },
     en: {
       'meta.title': 'Portfolio | Dominican Cloud — Web Design and Development',
+      'brand.sub': 'Design · Web · AI', 'logo.caption': 'Web · SEO · Artificial Intelligence',
+      'trust.seo': 'Technical SEO', 'trust.agents': 'AI Agents',
       'nav.home': 'Home', 'nav.projects': 'Projects', 'nav.services': 'Services', 'nav.machinery': 'Machinery', 'nav.resume': 'Resume', 'nav.contact': 'Contact',
       'hero.eyebrow': 'Bolívar Quiñones · Founder of Dominican Cloud',
       'hero.title': 'Your business deserves a <span class="grad">website that sells.</span>',
@@ -73,7 +77,7 @@ document.addEventListener('DOMContentLoaded', async () => {
       'mq.flow5t': 'Operation 24/7', 'mq.flow5d': 'Continuous monitoring and self-healing services.',
       'resume.eyebrow': 'Meet the person doing the work', 'resume.title': 'Resume — Bolívar Quiñones',
       'resume.sub': 'Senior Web Developer · Webmaster · AI-Assisted Developer. New York, NY, USA · U.S. Permanent Resident since 2021.',
-      'resume.dl_es': 'Descargar PDF en español', 'resume.dl_en': 'Download PDF in English',
+      'resume.dl_es': 'Download Spanish PDF', 'resume.dl_en': 'Download PDF in English',
       'contact.title': 'Ready for your next project?', 'contact.sub': 'Let’s talk about your website, migration, or custom application.',
       'contact.visit': 'Visit DominicanCloud.com',
       'footer.copy': '&copy; 2026 Dominican Cloud. Public portfolio of work done for clients.'
