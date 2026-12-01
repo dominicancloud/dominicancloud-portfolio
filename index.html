@@ -27,16 +27,22 @@
         </picture>
         <span class="brand-text"><span class="brand-name">Dominican Cloud</span><span class="brand-sub">Diseño · Web · IA</span></span>
       </a>
+      <div class="lang-switch" role="group" aria-label="Idioma / Language">
+        <button class="lang-btn active" data-lang="es" type="button">ES</button>
+        <button class="lang-btn" data-lang="en" type="button">EN</button>
+        <span class="lang-thumb" aria-hidden="true"></span>
+      </div>
       <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false">
         <span class="bar"></span><span class="bar"></span><span class="bar"></span>
       </button>
       <nav class="nav" id="main-nav">
         <ul class="nav-list">
-          <li><a href="#inicio" class="nav-link active">Inicio</a></li>
-          <li><a href="#proyectos" class="nav-link">Proyectos</a></li>
-          <li><a href="#servicios" class="nav-link">Servicios</a></li>
-          <li><a href="#curriculum" class="nav-link">Currículum</a></li>
-          <li><a href="#contacto" class="nav-link nav-cta">Contacto</a></li>
+          <li><a href="#inicio" class="nav-link active" data-i18n="nav.home">Inicio</a></li>
+          <li><a href="#proyectos" class="nav-link" data-i18n="nav.projects">Proyectos</a></li>
+          <li><a href="#servicios" class="nav-link" data-i18n="nav.services">Servicios</a></li>
+          <li><a href="#maquinaria" class="nav-link" data-i18n="nav.machinery">Maquinaria</a></li>
+          <li><a href="#curriculum" class="nav-link" data-i18n="nav.resume">Currículum</a></li>
+          <li><a href="#contacto" class="nav-link nav-cta" data-i18n="nav.contact">Contacto</a></li>
         </ul>
       </nav>
     </div>
@@ -47,19 +53,20 @@
       <div class="hero-glow" aria-hidden="true"></div>
       <div class="container hero-inner">
         <div class="hero-content">
-          <p class="hero-eyebrow">Bolívar Quiñones · Fundador de Dominican Cloud</p>
-          <h1 class="hero-title">Tu negocio merece una <span class="grad">web que vende.</span></h1>
-          <p class="hero-sub">Somos Dominican Cloud. Diseñamos, desarrollamos y administramos sitios web profesionales para clientes en República Dominicana, Estados Unidos y el mundo. Este es nuestro catálogo público de trabajos reales en producción.</p>
+          <p class="hero-eyebrow" data-i18n="hero.eyebrow">Bolívar Quiñones · Fundador de Dominican Cloud</p>
+          <h1 class="hero-title" data-i18n="hero.title">Tu negocio merece una <span class="grad">web que vende.</span></h1>
+          <p class="hero-sub" data-i18n="hero.sub">Somos Dominican Cloud. Diseñamos, desarrollamos y administramos sitios web profesionales para clientes en República Dominicana, Estados Unidos y el mundo. Este es nuestro catálogo público de trabajos reales en producción.</p>
           <div class="hero-stats">
-            <div class="stat"><span class="stat-number">23</span><span class="stat-label">Sitios en catálogo</span></div>
-            <div class="stat"><span class="stat-number">50+</span><span class="stat-label">Sitios construidos</span></div>
-            <div class="stat"><span class="stat-number">15+</span><span class="stat-label">Años de experiencia</span></div>
+            <div class="stat"><span class="stat-number">23</span><span class="stat-label" data-i18n="hero.stat1">Sitios en catálogo</span></div>
+            <div class="stat"><span class="stat-number">50+</span><span class="stat-label" data-i18n="hero.stat2">Sitios construidos</span></div>
+            <div class="stat"><span class="stat-number">15+</span><span class="stat-label" data-i18n="hero.stat3">Años de experiencia</span></div>
           </div>
           <div class="hero-actions">
-            <a href="#proyectos" class="btn btn-primary">Ver catálogo →</a>
-            <a href="#curriculum" class="btn btn-outline">Ver currículum</a>
+            <a href="#proyectos" class="btn btn-primary" data-i18n="hero.cta1">Ver catálogo →</a>
+            <a href="#maquinaria" class="btn btn-outline" data-i18n="hero.cta2">Mi maquinaria de trabajo</a>
+            <a href="#curriculum" class="btn btn-outline" data-i18n="hero.cta3">Ver currículum</a>
           </div>
-          <p class="hero-note">+400% tráfico orgánico promedio con SEO técnico · +150% conversiones con automatización e IA</p>
+          <p class="hero-note" data-i18n="hero.note">+400% tráfico orgánico promedio con SEO técnico · +150% conversiones con automatización e IA</p>
         </div>
         <div class="hero-visual">
           <div class="logo-card">
@@ -72,7 +79,7 @@
               <span>Web · SEO · Inteligencia Artificial</span>
             </div>
           </div>
-          <div class="hero-badge">● En producción · VPS propio Hestia</div>
+          <div class="hero-badge" data-i18n="hero.badge">● En producción · VPS propio Hestia</div>
         </div>
       </div>
       <div class="container">
@@ -84,20 +91,20 @@
 
     <section id="proyectos" class="proyectos">
       <div class="container">
-        <p class="section-eyebrow">Trabajos reales</p>
-        <h2 class="section-title">Catálogo de proyectos</h2>
-        <p class="section-sub">Sitios web activos construidos y gestionados para clientes reales: tanto en nuestra infraestructura Hestia (VPS propio) como en cuentas delegadas por clientes en Hostinger y plataformas externas.</p>
+        <p class="section-eyebrow" data-i18n="projects.eyebrow">Trabajos reales</p>
+        <h2 class="section-title" data-i18n="projects.title">Catálogo de proyectos</h2>
+        <p class="section-sub" data-i18n="projects.sub">Sitios web activos construidos y gestionados para clientes reales: tanto en nuestra infraestructura Hestia (VPS propio) como en cuentas delegadas por clientes en Hostinger y plataformas externas.</p>
 
         <div class="catalog-toolbar">
           <div class="filters" role="group" aria-label="Filtrar proyectos">
-            <button class="filter-btn active" data-filter="todos">Todos (23)</button>
-            <button class="filter-btn" data-filter="hestia">Hestia VPS (21)</button>
-            <button class="filter-btn" data-filter="externo">Hostinger / Externo (2)</button>
+            <button class="filter-btn active" data-filter="todos" data-i18n="projects.f_all">Todos (23)</button>
+            <button class="filter-btn" data-filter="hestia" data-i18n="projects.f_hestia">Hestia VPS (21)</button>
+            <button class="filter-btn" data-filter="externo" data-i18n="projects.f_ext">Hostinger / Externo (2)</button>
             <button class="filter-btn" data-filter="wordpress">WordPress</button>
-            <button class="filter-btn" data-filter="personalizado">Personalizado / Web App</button>
+            <button class="filter-btn" data-filter="personalizado" data-i18n="projects.f_custom">Personalizado / Web App</button>
           </div>
           <div class="search-wrap">
-            <input type="search" id="proyectos-search" class="search-input" placeholder="Buscar por nombre, dominio o industria..." aria-label="Buscar proyectos" />
+            <input type="search" id="proyectos-search" class="search-input" placeholder="Buscar por nombre, dominio o industria..." aria-label="Buscar proyectos" data-i18n-ph="projects.search" />
           </div>
         </div>
 
@@ -109,39 +116,174 @@
 
     <section id="servicios" class="servicios">
       <div class="container">
-        <p class="section-eyebrow">Lo que hacemos</p>
-        <h2 class="section-title">Capacidades técnicas</h2>
-        <p class="section-sub">Más allá del diseño visual: infraestructura, velocidad, SEO y operación continua.</p>
+        <p class="section-eyebrow" data-i18n="services.eyebrow">Lo que hacemos</p>
+        <h2 class="section-title" data-i18n="services.title">Capacidades técnicas</h2>
+        <p class="section-sub" data-i18n="services.sub">Más allá del diseño visual: infraestructura, velocidad, SEO y operación continua.</p>
         <div class="services-grid">
           <div class="service-card">
             <div class="service-icon">◈</div>
-            <h3>Diseño y Desarrollo WordPress</h3>
-            <p>Sitios corporativos, periódicos digitales, tiendas WooCommerce y páginas de servicios optimizadas para conversión.</p>
+            <h3 data-i18n="services.s1t">Diseño y Desarrollo WordPress</h3>
+            <p data-i18n="services.s1d">Sitios corporativos, periódicos digitales, tiendas WooCommerce y páginas de servicios optimizadas para conversión.</p>
           </div>
           <div class="service-card">
             <div class="service-icon">⬢</div>
-            <h3>Aplicaciones Web a Medida</h3>
-            <p>Desarrollo full-stack, paneles operativos, automatizaciones con IA y despliegue en contenedores seguros.</p>
+            <h3 data-i18n="services.s2t">Aplicaciones Web a Medida</h3>
+            <p data-i18n="services.s2d">Desarrollo full-stack, paneles operativos, automatizaciones con IA y despliegue en contenedores seguros.</p>
           </div>
           <div class="service-card">
             <div class="service-icon">⬡</div>
-            <h3>Hosting Administrado &amp; Migraciones</h3>
-            <p>Administración de servidores VPS con Hestia CP, SSL automático, copias de seguridad y migraciones sin tiempo de caída desde Hostinger u otros proveedores.</p>
+            <h3 data-i18n="services.s3t">Hosting Administrado &amp; Migraciones</h3>
+            <p data-i18n="services.s3d">Administración de servidores VPS con Hestia CP, SSL automático, copias de seguridad y migraciones sin tiempo de caída desde Hostinger u otros proveedores.</p>
           </div>
           <div class="service-card">
             <div class="service-icon">◎</div>
-            <h3>SEO y Marketing Digital</h3>
-            <p>SEO técnico, on-page, off-page y local, GA4, Search Console, Schema, Core Web Vitals, Google Ads y Meta Ads.</p>
+            <h3 data-i18n="services.s4t">SEO y Marketing Digital</h3>
+            <p data-i18n="services.s4d">SEO técnico, on-page, off-page y local, GA4, Search Console, Schema, Core Web Vitals, Google Ads y Meta Ads.</p>
           </div>
           <div class="service-card">
             <div class="service-icon">✦</div>
-            <h3>IA, Automatización y Vibe Coding</h3>
-            <p>Agentes de IA, chatbots, RAG, tareas programadas, monitoreo y servicios que se reparan solos en VPS propio.</p>
+            <h3 data-i18n="services.s5t">IA, Automatización y Vibe Coding</h3>
+            <p data-i18n="services.s5d">Agentes de IA, chatbots, RAG, tareas programadas, monitoreo y servicios que se reparan solos en VPS propio.</p>
           </div>
           <div class="service-card">
             <div class="service-icon">◆</div>
-            <h3>Tiendas y Pagos en Línea</h3>
-            <p>WooCommerce, Shopify, Stripe, PayPal y Authorize.net, con correo, seguridad y rendimiento incluidos.</p>
+            <h3 data-i18n="services.s6t">Tiendas y Pagos en Línea</h3>
+            <p data-i18n="services.s6d">WooCommerce, Shopify, Stripe, PayPal y Authorize.net, con correo, seguridad y rendimiento incluidos.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="maquinaria" class="maquinaria">
+      <div class="container">
+        <p class="section-eyebrow" data-i18n="mq.eyebrow">Mi maquinaria de trabajo</p>
+        <h2 class="section-title" data-i18n="mq.title">No es un freelancer con una laptop. Es una fábrica digital completa.</h2>
+        <p class="section-sub" data-i18n="mq.sub">Detrás de cada sitio que entrego hay un ecosistema ordenado: dirección humana, un equipo de agentes de inteligencia artificial con nombre propio, una pasarela de IA propia y un servidor VPS propio que trabaja 24/7. Así se ve, capa por capa.</p>
+
+        <!-- Flujo de trabajo -->
+        <div class="flow" role="list" aria-label="Flujo de trabajo">
+          <div class="flow-step" role="listitem"><span class="flow-num">01</span><strong data-i18n="mq.flow1t">Tu idea</strong><span data-i18n="mq.flow1d">Nos cuentas qué necesitas y para cuándo.</span></div>
+          <div class="flow-arrow" aria-hidden="true">→</div>
+          <div class="flow-step" role="listitem"><span class="flow-num">02</span><strong data-i18n="mq.flow2t">Dirección</strong><span data-i18n="mq.flow2d">Bolívar diseña la solución y reparte el trabajo.</span></div>
+          <div class="flow-arrow" aria-hidden="true">→</div>
+          <div class="flow-step" role="listitem"><span class="flow-num">03</span><strong data-i18n="mq.flow3t">Agentes IA</strong><span data-i18n="mq.flow3d">El equipo de agentes construye, revisa y prueba.</span></div>
+          <div class="flow-arrow" aria-hidden="true">→</div>
+          <div class="flow-step" role="listitem"><span class="flow-num">04</span><strong data-i18n="mq.flow4t">Infraestructura</strong><span data-i18n="mq.flow4d">Todo se publica en el VPS propio, con SSL y respaldo.</span></div>
+          <div class="flow-arrow" aria-hidden="true">→</div>
+          <div class="flow-step" role="listitem"><span class="flow-num">05</span><strong data-i18n="mq.flow5t">Operación 24/7</strong><span data-i18n="mq.flow5d">Monitoreo continuo y servicios que se reparan solos.</span></div>
+        </div>
+
+        <!-- ============ MAQUINARIA EN ESPAÑOL ============ -->
+        <div class="mq-panel" id="mq-es" lang="es">
+          <div class="layers">
+            <article class="layer">
+              <div class="layer-head"><span class="layer-num">01</span><div><h3>Dirección y arquitectura</h3><p class="layer-role">Bolívar Quiñones — Fundador y Arquitecto de Sistemas</p></div></div>
+              <p>Un solo responsable de principio a fin: diseña la solución, decide la tecnología, reparte el trabajo entre los agentes y verifica cada entrega en vivo antes de decir que está lista. Nada sale sin su revisión.</p>
+              <p class="chips"><span>Arquitectura web</span><span>Diseño</span><span>SEO</span><span>Decisión final</span></p>
+            </article>
+
+            <article class="layer">
+              <div class="layer-head"><span class="layer-num">02</span><div><h3>Equipo de agentes de IA</h3><p class="layer-role">El cuarteto, más los agentes de apoyo — cada uno con su oficio</p></div></div>
+              <div class="agent-grid">
+                <div class="agent-card"><strong>Muse AI</strong><span class="agent-role">Socio Ejecutivo y Guardián Autónomo</span><p>La mente ejecutiva: dirige, vigila la infraestructura 24/7 y remedia caídas.</p></div>
+                <div class="agent-card"><strong>Google Antigravity</strong><span class="agent-role">Desarrollo en IDE</span><p>El programador en la laptop: escribe y depura el código de las aplicaciones.</p></div>
+                <div class="agent-card"><strong>OpenClaw · Socio Z</strong><span class="agent-role">Operaciones web 24/7</span><p>El operador del VPS: publica, automatiza y ejecuta las tareas web del día a día.</p></div>
+                <div class="agent-card"><strong>Hermes Agent</strong><span class="agent-role">DevOps</span><p>El ingeniero de servidores: Docker, Hestia, DNS y bases de datos MariaDB.</p></div>
+              </div>
+              <p class="layer-note">Agentes de apoyo: <strong>Pi · OpenCode · DeepSeek · Grok Agent · ChatGPT · Prime Agent</strong> — y <strong>LAYA</strong>, el motor que decide qué modelo de IA usar en cada tarea.</p>
+            </article>
+
+            <article class="layer">
+              <div class="layer-head"><span class="layer-num">03</span><div><h3>El cerebro de IA — DC-ModelHub</h3><p class="layer-role">Pasarela propia de inteligencia artificial, no un chat prestado</p></div></div>
+              <p>Todos los agentes hablan con los modelos de IA a través de <strong>DC-ModelHub</strong>, nuestra pasarela unificada en el VPS. Primero lo gratis, y lo de pago solo como último respaldo, con un tope total compartido. Así el costo está bajo control y el trabajo nunca se detiene.</p>
+              <p class="chips"><span>DC-ModelHub</span><span>FreeLLMAPI</span><span>OpenRouter</span><span>Ollama local</span><span>Kaggle</span><span>Vibe Coding</span></p>
+              <div class="mq-stats"><div><strong>Gratis primero</strong><span>modelos gratuitos como primera opción</span></div><div><strong>US$25 / semana</strong><span>tope total de pago, compartido por todos los agentes</span></div><div><strong>24/7</strong><span>la pasarela nunca duerme</span></div></div>
+            </article>
+
+            <article class="layer">
+              <div class="layer-head"><span class="layer-num">04</span><div><h3>Infraestructura propia — VPS Oracle Cloud</h3><p class="layer-role">Servidor propio en Chicago, EE. UU. · Nada alquilado por horas</p></div></div>
+              <p>Los sitios de los clientes viven en <strong>nuestro propio servidor</strong>, no en un hosting compartido con miles de desconocidos: 6 procesadores virtuales y 48 GB de memoria, Ubuntu, panel HestiaCP, Nginx, PHP 8.3, MariaDB, Docker y PostgreSQL, con certificado SSL automático y correo por Brevo.</p>
+              <p class="chips"><span>Oracle Cloud · 170.9.240.115</span><span>6 OCPU · 48 GB RAM</span><span>HestiaCP</span><span>Nginx</span><span>PHP 8.3</span><span>MariaDB</span><span>Docker</span><span>PostgreSQL</span><span>SSL Let's Encrypt</span><span>Cloudflare</span><span>Tailscale</span></p>
+              <p class="layer-note">Monitoreo continuo con auto-reparación: si un servicio cae, el guardián lo reinicia, purga la caché y verifica que el sitio responda 200 — muchas veces antes de que alguien lo note.</p>
+            </article>
+
+            <article class="layer">
+              <div class="layer-head"><span class="layer-num">05</span><div><h3>La fábrica de aplicaciones</h3><p class="layer-role">Herramientas propias que construyen para los clientes</p></div></div>
+              <div class="app-grid">
+                <div class="app-card"><strong>WebForge</strong><p>Constructor de sitios web con IA: del prototipo al sitio publicado, con sandbox de pruebas propio.</p></div>
+                <div class="app-card"><strong>Studio</strong><p>Estudio creativo con IA: imágenes y vídeo generados para los proyectos de los clientes.</p></div>
+                <div class="app-card"><strong>Centro de Mando</strong><p>Panel ejecutivo con todos los agentes y aplicaciones en un solo lugar.</p></div>
+                <div class="app-card"><strong>Tarjetas Digitales</strong><p>Tarjetas de presentación digitales con QR y enlace propio, listas para compartir.</p></div>
+                <div class="app-card"><strong>Portal de Tareas</strong><p>Seguimiento ordenado de cada encargo, con su estado y su responsable.</p></div>
+                <div class="app-card"><strong>Bitácora Central</strong><p>El registro compartido donde todos los agentes anotan lo que hacen, para que nada se pierda.</p></div>
+              </div>
+              <p class="layer-note">Conocimiento organizado en cuatro wikis: <strong>Obsidian · Anytype · Notion · AppFlowy</strong>.</p>
+            </article>
+          </div>
+
+          <h3 class="mq-why-title">Por qué esto importa para quien me contrata</h3>
+          <div class="why-grid">
+            <div class="why-card"><strong>Un solo responsable</strong><p>Usted habla conmigo, y yo respondo por todo: diseño, código, servidor y seguimiento.</p></div>
+            <div class="why-card"><strong>Sin intermediarios</strong><p>No subcontrato su proyecto a desconocidos: lo hace mi equipo y mi infraestructura.</p></div>
+            <div class="why-card"><strong>Todo documentado</strong><p>Cada tarea, cada cambio y cada entrega quedan registrados y con respaldo.</p></div>
+            <div class="why-card"><strong>Siempre encendido</strong><p>Monitoreo 24/7 con auto-reparación: su sitio no depende de que alguien esté despierto.</p></div>
+          </div>
+        </div>
+
+        <!-- ============ MACHINERY IN ENGLISH ============ -->
+        <div class="mq-panel" id="mq-en" lang="en" hidden>
+          <div class="layers">
+            <article class="layer">
+              <div class="layer-head"><span class="layer-num">01</span><div><h3>Direction and architecture</h3><p class="layer-role">Bolívar Quiñones — Founder and Systems Architect</p></div></div>
+              <p>One person accountable from start to finish: he designs the solution, chooses the technology, assigns work to the agents, and verifies every delivery live before calling it done. Nothing ships without his review.</p>
+              <p class="chips"><span>Web architecture</span><span>Design</span><span>SEO</span><span>Final decision</span></p>
+            </article>
+
+            <article class="layer">
+              <div class="layer-head"><span class="layer-num">02</span><div><h3>AI agent team</h3><p class="layer-role">The core four, plus support agents — each with its own craft</p></div></div>
+              <div class="agent-grid">
+                <div class="agent-card"><strong>Muse AI</strong><span class="agent-role">Executive Partner and Autonomous Guardian</span><p>The executive mind: directs, watches infrastructure 24/7, and fixes outages.</p></div>
+                <div class="agent-card"><strong>Google Antigravity</strong><span class="agent-role">IDE development</span><p>The programmer on the laptop: writes and debugs application code.</p></div>
+                <div class="agent-card"><strong>OpenClaw · Socio Z</strong><span class="agent-role">Web operations 24/7</span><p>The VPS operator: publishes, automates, and runs day-to-day web tasks.</p></div>
+                <div class="agent-card"><strong>Hermes Agent</strong><span class="agent-role">DevOps</span><p>The server engineer: Docker, Hestia, DNS, and MariaDB databases.</p></div>
+              </div>
+              <p class="layer-note">Support agents: <strong>Pi · OpenCode · DeepSeek · Grok Agent · ChatGPT · Prime Agent</strong> — and <strong>LAYA</strong>, the engine that decides which AI model to use for each task.</p>
+            </article>
+
+            <article class="layer">
+              <div class="layer-head"><span class="layer-num">03</span><div><h3>The AI brain — DC-ModelHub</h3><p class="layer-role">Our own AI gateway, not a borrowed chat</p></div></div>
+              <p>Every agent reaches AI models through <strong>DC-ModelHub</strong>, our unified gateway on the VPS. Free first, and paid only as a last resort, under one shared cap. Costs stay under control and work never stops.</p>
+              <p class="chips"><span>DC-ModelHub</span><span>FreeLLMAPI</span><span>OpenRouter</span><span>Local Ollama</span><span>Kaggle</span><span>Vibe Coding</span></p>
+              <div class="mq-stats"><div><strong>Free first</strong><span>free models as the first choice</span></div><div><strong>US$25 / week</strong><span>total paid cap, shared by all agents</span></div><div><strong>24/7</strong><span>the gateway never sleeps</span></div></div>
+            </article>
+
+            <article class="layer">
+              <div class="layer-head"><span class="layer-num">04</span><div><h3>Our own infrastructure — Oracle Cloud VPS</h3><p class="layer-role">Our own server in Chicago, USA · Nothing rented by the hour</p></div></div>
+              <p>Client sites live on <strong>our own server</strong>, not on shared hosting with thousands of strangers: 6 virtual CPUs and 48 GB of memory, Ubuntu, HestiaCP panel, Nginx, PHP 8.3, MariaDB, Docker, and PostgreSQL, with automatic SSL certificates and email via Brevo.</p>
+              <p class="chips"><span>Oracle Cloud · 170.9.240.115</span><span>6 OCPU · 48 GB RAM</span><span>HestiaCP</span><span>Nginx</span><span>PHP 8.3</span><span>MariaDB</span><span>Docker</span><span>PostgreSQL</span><span>SSL Let's Encrypt</span><span>Cloudflare</span><span>Tailscale</span></p>
+              <p class="layer-note">Continuous monitoring with self-healing: if a service goes down, the guardian restarts it, clears the cache, and verifies the site answers 200 — often before anyone notices.</p>
+            </article>
+
+            <article class="layer">
+              <div class="layer-head"><span class="layer-num">05</span><div><h3>The application factory</h3><p class="layer-role">Our own tools that build for clients</p></div></div>
+              <div class="app-grid">
+                <div class="app-card"><strong>WebForge</strong><p>AI website builder: from prototype to published site, with its own test sandbox.</p></div>
+                <div class="app-card"><strong>Studio</strong><p>AI creative studio: generated images and video for client projects.</p></div>
+                <div class="app-card"><strong>Command Center</strong><p>Executive panel with every agent and application in one place.</p></div>
+                <div class="app-card"><strong>Digital Cards</strong><p>Digital business cards with QR code and personal link, ready to share.</p></div>
+                <div class="app-card"><strong>Task Portal</strong><p>Orderly tracking of every assignment, with its status and owner.</p></div>
+                <div class="app-card"><strong>Central Logbook</strong><p>The shared record where all agents log what they do, so nothing gets lost.</p></div>
+              </div>
+              <p class="layer-note">Knowledge organized in four wikis: <strong>Obsidian · Anytype · Notion · AppFlowy</strong>.</p>
+            </article>
+          </div>
+
+          <h3 class="mq-why-title">Why this matters to whoever hires me</h3>
+          <div class="why-grid">
+            <div class="why-card"><strong>One accountable person</strong><p>You talk to me, and I answer for everything: design, code, server, and follow-up.</p></div>
+            <div class="why-card"><strong>No middlemen</strong><p>I do not subcontract your project to strangers: my team and my infrastructure do it.</p></div>
+            <div class="why-card"><strong>Everything documented</strong><p>Every task, every change, and every delivery is recorded and backed up.</p></div>
+            <div class="why-card"><strong>Always on</strong><p>24/7 monitoring with self-healing: your site does not depend on someone being awake.</p></div>
           </div>
         </div>
       </div>
@@ -149,9 +291,9 @@
 
     <section id="curriculum" class="curriculum">
       <div class="container">
-        <p class="section-eyebrow">Conoce a quien hace el trabajo</p>
-        <h2 class="section-title">Currículum — Bolívar Quiñones</h2>
-        <p class="section-sub">Desarrollador Web Senior · Webmaster · Desarrollador con Inteligencia Artificial. Nueva York, NY, EE. UU. · Residente Permanente de EE. UU. desde 2021.</p>
+        <p class="section-eyebrow" data-i18n="resume.eyebrow">Conoce a quien hace el trabajo</p>
+        <h2 class="section-title" data-i18n="resume.title">Currículum — Bolívar Quiñones</h2>
+        <p class="section-sub" data-i18n="resume.sub">Desarrollador Web Senior · Webmaster · Desarrollador con Inteligencia Artificial. Nueva York, NY, EE. UU. · Residente Permanente de EE. UU. desde 2021.</p>
 
         <div class="cv-toolbar">
           <div class="cv-lang" role="group" aria-label="Idioma del currículum">
@@ -159,8 +301,8 @@
             <button class="cv-lang-btn" data-cv-lang="en" type="button">English</button>
           </div>
           <div class="cv-downloads">
-            <a class="btn btn-primary btn-sm" href="cv/curriculum-bolivar-quinones-ES.pdf" target="_blank" rel="noopener">Descargar PDF en español</a>
-            <a class="btn btn-outline btn-sm" href="cv/resume-bolivar-quinones-EN.pdf" target="_blank" rel="noopener">Download PDF in English</a>
+            <a class="btn btn-primary btn-sm" href="cv/curriculum-bolivar-quinones-ES.pdf" target="_blank" rel="noopener" data-i18n="resume.dl_es">Descargar PDF en español</a>
+            <a class="btn btn-outline btn-sm" href="cv/resume-bolivar-quinones-EN.pdf" target="_blank" rel="noopener" data-i18n="resume.dl_en">Download PDF in English</a>
           </div>
         </div>
 
@@ -320,10 +462,10 @@
 
     <section id="contacto" class="contacto">
       <div class="container contacto-inner">
-        <h2 class="section-title">¿Listo para tu próximo proyecto?</h2>
-        <p class="section-sub">Hablemos sobre tu sitio web, migración o aplicación a medida.</p>
+        <h2 class="section-title" data-i18n="contact.title">¿Listo para tu próximo proyecto?</h2>
+        <p class="section-sub" data-i18n="contact.sub">Hablemos sobre tu sitio web, migración o aplicación a medida.</p>
         <div class="contacto-actions">
-          <a href="https://dominicancloud.com/" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Visitar DominicanCloud.com</a>
+          <a href="https://dominicancloud.com/" class="btn btn-primary" target="_blank" rel="noopener noreferrer" data-i18n="contact.visit">Visitar DominicanCloud.com</a>
           <a href="mailto:dominicancloud@gmail.com" class="btn btn-outline">dominicancloud@gmail.com</a>
           <a href="https://github.com/dominicancloud" class="btn btn-outline" target="_blank" rel="noopener noreferrer">GitHub</a>
         </div>
@@ -340,7 +482,7 @@
         </picture>
         <div>
           <p class="footer-tag">Dominican Cloud</p>
-          <p class="footer-copy">&copy; 2026 Dominican Cloud. Portafolio público de trabajos realizados para clientes.</p>
+          <p class="footer-copy" data-i18n="footer.copy">&copy; 2026 Dominican Cloud. Portafolio público de trabajos realizados para clientes.</p>
         </div>
       </div>
       <div class="footer-social">
