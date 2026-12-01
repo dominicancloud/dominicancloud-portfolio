@@ -122,10 +122,13 @@ a { color: inherit; }
 .btn-primary:hover { box-shadow: 0 12px 28px rgba(230,57,70,.45); }
 .btn-outline { border: 1px solid var(--c-border); color: var(--c-text); background: rgba(255,255,255,.03); }
 .btn-outline:hover { background: var(--c-surface); border-color: var(--c-blue); }
-/* Botón de WhatsApp: verde oficial, con icono de chat y el número visible. */
-.btn-whatsapp { background: linear-gradient(135deg, #25D366, #128C7E); color: #fff; box-shadow: 0 8px 22px rgba(37,211,102,.35); display: inline-flex; align-items: center; gap: 8px; }
-.btn-whatsapp:hover { box-shadow: 0 12px 28px rgba(37,211,102,.45); }
+/* Botón de WhatsApp: relleno verde oficial sólido, texto blanco con sombra negra. */
+.btn-whatsapp { background: #25D366; color: #fff; text-shadow: 0 1px 3px rgba(0,0,0,.55); box-shadow: 0 8px 22px rgba(37,211,102,.35); display: inline-flex; align-items: center; gap: 8px; }
+.btn-whatsapp:hover { background: #1fb857; box-shadow: 0 12px 28px rgba(37,211,102,.45); }
 .btn-whatsapp svg { flex: 0 0 auto; }
+/* Botón de correo: relleno azul corporativo, texto blanco con sombra negra. */
+.btn-email { background: #1a73e8; color: #fff; text-shadow: 0 1px 3px rgba(0,0,0,.55); box-shadow: 0 8px 22px rgba(26,115,232,.35); }
+.btn-email:hover { background: #1765cc; box-shadow: 0 12px 28px rgba(26,115,232,.45); }
 
 /* Sections */
 .section-eyebrow { color: var(--c-primary); font-weight: 700; font-size: 13px; letter-spacing: .14em; text-transform: uppercase; margin: 0 0 8px; }
