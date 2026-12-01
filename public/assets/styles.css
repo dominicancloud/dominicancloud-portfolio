@@ -288,10 +288,12 @@ a { color: inherit; }
 .app-card { background: rgba(255,255,255,.03); border: 1px solid rgba(255,255,255,.09); border-radius: 14px; padding: 16px; }
 .app-card strong { display: block; font-size: 15px; margin-bottom: 6px; }
 .app-card p { margin: 0; font-size: 13.5px; color: var(--c-muted); line-height: 1.5; }
-.mq-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 18px; }
-.mq-stats > div { background: rgba(255,255,255,.03); border: 1px solid rgba(255,255,255,.09); border-radius: 14px; padding: 16px; text-align: center; }
-.mq-stats strong { display: block; font-family: var(--font-display); font-size: 17px; margin-bottom: 4px; }
-.mq-stats span { font-size: 12.5px; color: var(--c-muted); line-height: 1.4; }
+.mq-models-title { font-size: 17px; margin: 20px 0 12px; }
+.model-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 4px; }
+.model-card { background: rgba(255,255,255,.03); border: 1px solid rgba(255,255,255,.09); border-radius: 14px; padding: 16px; }
+.model-card strong { display: block; font-size: 15px; }
+.model-card span { display: block; font-size: 12px; font-weight: 700; color: #ff8a8a; margin: 3px 0 8px; text-transform: uppercase; letter-spacing: .04em; }
+.model-card p { margin: 0; font-size: 13.5px; color: var(--c-muted); line-height: 1.5; }
 .mq-why-title { font-size: 22px; margin: 36px 0 16px; text-align: center; }
 .why-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
 .why-card { background: var(--c-surface); border: 1px solid var(--c-border); border-radius: 16px; padding: 20px; }
@@ -302,12 +304,12 @@ a { color: inherit; }
 @media (max-width: 1024px) {
   .flow { flex-direction: column; }
   .flow-arrow { transform: rotate(90deg); margin: 2px auto; }
-  .app-grid { grid-template-columns: repeat(2, 1fr); }
+  .app-grid, .model-grid { grid-template-columns: repeat(2, 1fr); }
   .why-grid { grid-template-columns: repeat(2, 1fr); }
 }
 @media (max-width: 768px) {
   .layer { padding: 20px; }
-  .agent-grid, .app-grid, .mq-stats { grid-template-columns: 1fr; }
+  .agent-grid, .app-grid, .model-grid { grid-template-columns: 1fr; }
   .why-grid { grid-template-columns: 1fr; }
   .layer-head h3 { font-size: 18px; }
   .mq-why-title { font-size: 19px; }
