@@ -100,7 +100,42 @@ document.addEventListener('DOMContentLoaded', async () => {
       const open = nav.classList.toggle('open');
       toggle.setAttribute('aria-expanded', String(open));
     });
+    nav.querySelectorAll('.nav-link').forEach((a) => {
+      a.addEventListener('click', () => nav.classList.remove('open'));
+    });
   }
+
+  // Currículum ES / EN — pestaña de idioma
+  const cvBtns = document.querySelectorAll('.cv-lang-btn');
+  const cvEs = document.getElementById('cv-es');
+  const cvEn = document.getElementById('cv-en');
+  function showCv(lang) {
+    cvBtns.forEach((b) => b.classList.toggle('active', b.dataset.cvLang === lang));
+    if (cvEs) cvEs.hidden = lang !== 'es';
+    if (cvEn) cvEn.hidden = lang !== 'en';
+  }
+  cvBtns.forEach((b) => b.addEventListener('click', () => showCv(b.dataset.cvLang || 'es')));
+  // Si el navegador está en inglés, mostrar el CV en inglés por defecto
+  if ((navigator.language || '').toLowerCase().startsWith('en')) showCv('en');
+
+  // Resaltar la sección activa en el menú
+  const sections = ['inicio', 'proyectos', 'servicios', 'curriculum', 'contacto']
+    .map((id) => document.getElementById(id)).filter(Boolean);
+  const navLinks = document.querySelectorAll('.nav-link');
+  const onScroll = () => {
+    let current = 'inicio';
+    sections.forEach((s) => { if (s.getBoundingClientRect().top <= 120) current = s.id; });
+    navLinks.forEach((a) => a.classList.toggle('active', a.getAttribute('href') === '#' + current));
+  };
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  // Aparición suave de secciones y tarjetas
+  document.querySelectorAll('section').forEach((s) => s.classList.add('reveal'));
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); } });
+  }, { threshold: 0.08 });
+  document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
 
   render();
 });

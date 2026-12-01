@@ -4,17 +4,29 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Portafolio | Dominican Cloud — Diseño y Desarrollo Web</title>
-  <meta name="description" content="Catálogo público de 23 sitios web diseñados, desarrollados y administrados por Dominican Cloud en Hestia VPS y Hostinger delegado." />
-  <meta name="keywords" content="diseño web, desarrollo web, WordPress, portafolio, Dominican Cloud, Hestia, Hostinger, República Dominicana" />
+  <meta name="description" content="Catálogo público de 23 sitios web diseñados, desarrollados y administrados por Dominican Cloud en Hestia VPS y Hostinger delegado. Currículum de Bolívar Quiñones en español e inglés." />
+  <meta name="keywords" content="diseño web, desarrollo web, WordPress, portafolio, Dominican Cloud, Hestia, Hostinger, República Dominicana, Bolívar Quiñones" />
+  <meta property="og:title" content="Dominican Cloud — Portafolio" />
+  <meta property="og:description" content="Tu negocio merece una web que vende. 23 sitios reales en producción, por Bolívar Quiñones." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/logo.png" />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="preload" href="assets/styles.css" as="style" />
   <link rel="stylesheet" href="assets/styles.css" />
+  <noscript><style>.reveal { opacity: 1 !important; transform: none !important; }</style></noscript>
 </head>
 <body>
   <header class="site-header">
     <div class="container header-inner">
       <a href="#inicio" class="brand" aria-label="Dominican Cloud — Inicio">
-        <span class="brand-mark">DC</span>
-        <span class="brand-name">Dominican Cloud</span>
+        <picture>
+          <source srcset="assets/logo-mark.webp" type="image/webp" />
+          <img src="assets/logo-mark.png" alt="Logo Dominican Cloud — cohete sobre la luna" class="brand-logo" width="44" height="44" />
+        </picture>
+        <span class="brand-text"><span class="brand-name">Dominican Cloud</span><span class="brand-sub">Diseño · Web · IA</span></span>
       </a>
       <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false">
         <span class="bar"></span><span class="bar"></span><span class="bar"></span>
@@ -24,7 +36,8 @@
           <li><a href="#inicio" class="nav-link active">Inicio</a></li>
           <li><a href="#proyectos" class="nav-link">Proyectos</a></li>
           <li><a href="#servicios" class="nav-link">Servicios</a></li>
-          <li><a href="#contacto" class="nav-link">Contacto</a></li>
+          <li><a href="#curriculum" class="nav-link">Currículum</a></li>
+          <li><a href="#contacto" class="nav-link nav-cta">Contacto</a></li>
         </ul>
       </nav>
     </div>
@@ -32,23 +45,47 @@
 
   <main>
     <section id="inicio" class="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
       <div class="container hero-inner">
         <div class="hero-content">
-          <h1 class="hero-title">Tu negocio merece una web que vende.</h1>
+          <p class="hero-eyebrow">Bolívar Quiñones · Fundador de Dominican Cloud</p>
+          <h1 class="hero-title">Tu negocio merece una <span class="grad">web que vende.</span></h1>
           <p class="hero-sub">Somos Dominican Cloud. Diseñamos, desarrollamos y administramos sitios web profesionales para clientes en República Dominicana, Estados Unidos y el mundo. Este es nuestro catálogo público de trabajos reales en producción.</p>
           <div class="hero-stats">
             <div class="stat"><span class="stat-number">23</span><span class="stat-label">Sitios en catálogo</span></div>
-            <div class="stat"><span class="stat-number">21</span><span class="stat-label">Alojados en Hestia VPS</span></div>
-            <div class="stat"><span class="stat-number">2</span><span class="stat-label">Delegados en Hostinger / Externo</span></div>
+            <div class="stat"><span class="stat-number">50+</span><span class="stat-label">Sitios construidos</span></div>
+            <div class="stat"><span class="stat-number">15+</span><span class="stat-label">Años de experiencia</span></div>
           </div>
-          <a href="#proyectos" class="btn btn-primary">Ver catálogo</a>
-          <a href="#contacto" class="btn btn-outline">Contactar</a>
+          <div class="hero-actions">
+            <a href="#proyectos" class="btn btn-primary">Ver catálogo →</a>
+            <a href="#curriculum" class="btn btn-outline">Ver currículum</a>
+          </div>
+          <p class="hero-note">+400% tráfico orgánico promedio con SEO técnico · +150% conversiones con automatización e IA</p>
+        </div>
+        <div class="hero-visual">
+          <div class="logo-card">
+            <picture>
+              <source srcset="assets/logo.webp" type="image/webp" />
+              <img src="assets/logo.png" alt="Logo oficial de Dominican Cloud: un cohete rojo sobre la luna" class="logo-full" width="1000" height="677" />
+            </picture>
+            <div class="logo-caption">
+              <strong>Dominican Cloud</strong>
+              <span>Web · SEO · Inteligencia Artificial</span>
+            </div>
+          </div>
+          <div class="hero-badge">● En producción · VPS propio Hestia</div>
+        </div>
+      </div>
+      <div class="container">
+        <div class="trust-strip">
+          <span>WordPress</span><span>WooCommerce</span><span>SEO técnico</span><span>Stripe &amp; PayPal</span><span>Agentes de IA</span><span>Vibe Coding</span><span>Hestia VPS</span>
         </div>
       </div>
     </section>
 
     <section id="proyectos" class="proyectos">
       <div class="container">
+        <p class="section-eyebrow">Trabajos reales</p>
         <h2 class="section-title">Catálogo de proyectos</h2>
         <p class="section-sub">Sitios web activos construidos y gestionados para clientes reales: tanto en nuestra infraestructura Hestia (VPS propio) como en cuentas delegadas por clientes en Hostinger y plataformas externas.</p>
 
@@ -73,22 +110,212 @@
 
     <section id="servicios" class="servicios">
       <div class="container">
+        <p class="section-eyebrow">Lo que hacemos</p>
         <h2 class="section-title">Capacidades técnicas</h2>
         <p class="section-sub">Más allá del diseño visual: infraestructura, velocidad, SEO y operación continua.</p>
         <div class="services-grid">
           <div class="service-card">
+            <div class="service-icon">◈</div>
             <h3>Diseño y Desarrollo WordPress</h3>
             <p>Sitios corporativos, periódicos digitales, tiendas WooCommerce y páginas de servicios optimizadas para conversión.</p>
           </div>
           <div class="service-card">
+            <div class="service-icon">⬢</div>
             <h3>Aplicaciones Web a Medida</h3>
             <p>Desarrollo full-stack, paneles operativos, automatizaciones con IA y despliegue en contenedores seguros.</p>
           </div>
           <div class="service-card">
+            <div class="service-icon">⬡</div>
             <h3>Hosting Administrado &amp; Migraciones</h3>
             <p>Administración de servidores VPS con Hestia CP, SSL automático, copias de seguridad y migraciones sin tiempo de caída desde Hostinger u otros proveedores.</p>
           </div>
+          <div class="service-card">
+            <div class="service-icon">◎</div>
+            <h3>SEO y Marketing Digital</h3>
+            <p>SEO técnico, on-page, off-page y local, GA4, Search Console, Schema, Core Web Vitals, Google Ads y Meta Ads.</p>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">✦</div>
+            <h3>IA, Automatización y Vibe Coding</h3>
+            <p>Agentes de IA, chatbots, RAG, tareas programadas, monitoreo y servicios que se reparan solos en VPS propio.</p>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">◆</div>
+            <h3>Tiendas y Pagos en Línea</h3>
+            <p>WooCommerce, Shopify, Stripe, PayPal y Authorize.net, con correo, seguridad y rendimiento incluidos.</p>
+          </div>
         </div>
+      </div>
+    </section>
+
+    <section id="curriculum" class="curriculum">
+      <div class="container">
+        <p class="section-eyebrow">Conoce a quien hace el trabajo</p>
+        <h2 class="section-title">Currículum — Bolívar Quiñones</h2>
+        <p class="section-sub">Desarrollador Web Senior · Webmaster · Desarrollador con Inteligencia Artificial. Nueva York, NY, EE. UU. · Residente Permanente de EE. UU. desde 2021.</p>
+
+        <div class="cv-toolbar">
+          <div class="cv-lang" role="group" aria-label="Idioma del currículum">
+            <button class="cv-lang-btn active" data-cv-lang="es" type="button">Español</button>
+            <button class="cv-lang-btn" data-cv-lang="en" type="button">English</button>
+          </div>
+          <div class="cv-downloads">
+            <a class="btn btn-primary btn-sm" href="cv/curriculum-bolivar-quinones-ES.pdf" target="_blank" rel="noopener">Descargar PDF en español</a>
+            <a class="btn btn-outline btn-sm" href="cv/resume-bolivar-quinones-EN.pdf" target="_blank" rel="noopener">Download PDF in English</a>
+          </div>
+        </div>
+
+        <div class="cv-contact">
+          <a href="mailto:info@dominicancloud.com">info@dominicancloud.com</a>
+          <span>·</span><a href="tel:+13477373858">+1 (347) 737-3858</a>
+          <span>·</span><span>+1 (814) 300-8042 (WhatsApp)</span>
+          <span>·</span><span>+1 (809) 301-6226 (Rep. Dom.)</span>
+          <span>·</span><a href="https://www.linkedin.com/in/bolivarq" target="_blank" rel="noopener">linkedin.com/in/bolivarq</a>
+          <span>·</span><a href="https://dominicancloud.com/" target="_blank" rel="noopener">dominicancloud.com</a>
+          <span>·</span><a href="https://bolivarq.com/" target="_blank" rel="noopener">bolivarq.com</a>
+        </div>
+
+        <!-- ============ CURRÍCULUM EN ESPAÑOL ============ -->
+        <article class="cv-panel" id="cv-es" lang="es">
+          <div class="cv-block">
+            <h3>Perfil profesional</h3>
+            <p>Desarrollador Web Senior y Webmaster con más de 15 años creando, manteniendo y haciendo crecer sitios web para empresas en Estados Unidos, República Dominicana y el Caribe. Especialista en WordPress, SEO técnico, comercio electrónico y administración de servidores. Hoy trabajo todos los días con inteligencia artificial: agentes de IA, automatización y Vibe Coding para construir más rápido, con mejor calidad y menor costo. Convierto ideas en sitios web, tiendas en línea y sistemas automatizados que funcionan.</p>
+          </div>
+          <div class="cv-block">
+            <h3>Experiencia profesional</h3>
+            <div class="cv-job">
+              <h4>Desarrollador Web Senior y Líder Técnico — Dominican Cloud, EE. UU. / República Dominicana — 2015 a la fecha</h4>
+              <ul>
+                <li>Construí y mantengo más de 50 sitios web para clientes en EE. UU., República Dominicana y el Caribe.</li>
+                <li>Aumenté el tráfico orgánico promedio en más de 400% con SEO técnico.</li>
+                <li>Aumenté las conversiones en más de 150% con sistemas automatizados y con IA.</li>
+                <li>Administro WordPress, WooCommerce, pagos con Stripe y PayPal, sistemas de correo, seguridad, respaldos y rendimiento.</li>
+                <li>Dirijo proyectos web desde la idea hasta el lanzamiento: diseño, desarrollo, contenido, SEO y mantenimiento.</li>
+              </ul>
+            </div>
+            <div class="cv-job">
+              <h4>Consultor Senior de Marketing Digital y SEO — Clientes internacionales, remoto — 2010 a la fecha</h4>
+              <ul><li>Consultoría de SEO, marketing digital y web para clientes internacionales.</li><li>SEO local, Google Business Profile, Google Ads y Meta Ads.</li></ul>
+            </div>
+            <div class="cv-job">
+              <h4>Webmaster y Desarrollador — Proyectos independientes, República Dominicana y EE. UU. — 2000 a 2015</h4>
+              <ul><li>Diseño, desarrollo y mantenimiento de sitios web y plataformas digitales.</li></ul>
+            </div>
+          </div>
+          <div class="cv-block">
+            <h3>Inteligencia artificial, automatización y Vibe Coding — práctica actual</h3>
+            <ul>
+              <li><strong>Vibe Coding:</strong> describo la aplicación en lenguaje natural, genero el código con IA, lo reviso, lo pruebo y lo publico. Desarrollo más rápido, sin perder el control humano de la calidad y la seguridad.</li>
+              <li><strong>Agentes de IA:</strong> diseño y opero agentes de IA que ayudan con contenido, atención al cliente, monitoreo web y tareas diarias.</li>
+              <li><strong>Harnesses de automatización en mi propio VPS:</strong> tareas programadas, monitoreo, alertas automáticas, servicios que se reparan solos, renovación de SSL y respaldos.</li>
+              <li><strong>Herramientas de IA de uso diario:</strong> Claude, GPT-4, Gemini, Grok y otros modelos, además de RAG, chatbots e imágenes y video generados con IA.</li>
+              <li>Construí y opero mi propia pasarela de IA y mi plataforma de desarrollo para probar modelos, prompts y flujos de trabajo antes de usarlos en producción.</li>
+            </ul>
+          </div>
+          <div class="cv-block">
+            <h3>Plataformas de IA y creación rápida que manejo</h3>
+            <p class="chips"><span>Google Stitch</span><span>Google Flow (Veo)</span><span>NotebookLM</span><span>Google AI Studio</span><span>v0</span><span>Lovable</span><span>Framer</span><span>Relume</span><span>10Web AI Builder</span><span>ZipWP</span></p>
+            <h3 class="cv-h3">Agentes y harnesses que opero</h3>
+            <p class="chips"><span>Muse AI</span><span>Google Antigravity</span><span>OpenClaw</span><span>Hermes Agent</span><span>Prime Agent</span><span>Pi</span><span>OpenCode</span><span>Grok Agent</span><span>DeepSeek</span><span>ChatGPT</span></p>
+          </div>
+          <div class="cv-block">
+            <h3>Competencias técnicas</h3>
+            <ul>
+              <li><strong>Web y CMS:</strong> WordPress, WooCommerce, HTML5, CSS3, JavaScript, PHP, Shopify, Elementor Pro, Crocoblock JetEngine, diseño responsive, APIs.</li>
+              <li><strong>SEO y marketing:</strong> SEO técnico, on-page, off-page y local, GA4, Search Console, Schema, Core Web Vitals, Google Ads, Meta Ads, email marketing con Brevo.</li>
+              <li><strong>Servidores, nube y publicación:</strong> VPS en Oracle Cloud, HestiaCP, Hostinger, Nginx, PHP 8.3, MariaDB, Docker, DNS, SSL/TLS, CDN, Linux, Cloudflare, Netlify, GitHub.</li>
+              <li><strong>Comercio electrónico y pagos:</strong> WooCommerce, Shopify, Stripe, PayPal, Authorize.net.</li>
+              <li><strong>Diseño y organización:</strong> Photoshop, Illustrator, Canva, Figma, Midjourney, DALL-E 3, Stable Diffusion, Notion, Obsidian, Anytype, AppFlowy.</li>
+            </ul>
+          </div>
+          <div class="cv-two">
+            <div class="cv-block">
+              <h3>Educación</h3>
+              <ul>
+                <li>Bachillerato completo. Estudios de Arquitectura en UTESA, avanzados, sin completar.</li>
+                <li>Bellas Artes con Rosy García, 1981. Dibujo Profesional, Modern School of Miami, 1985.</li>
+                <li>Marketing Digital 360 con énfasis en IA, Madi Academy, 2024.</li>
+                <li>Formación continua en WordPress, SEO avanzado, Google Analytics, IA y automatización.</li>
+              </ul>
+            </div>
+            <div class="cv-block">
+              <h3>Idiomas</h3>
+              <p>Español: nativo. Inglés: funcional, con apoyo tecnológico.</p>
+              <p class="cv-note">Referencias disponibles a petición.</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- ============ RESUME IN ENGLISH ============ -->
+        <article class="cv-panel" id="cv-en" lang="en" hidden>
+          <div class="cv-block">
+            <h3>Professional Profile</h3>
+            <p>Senior Web Developer and Webmaster with more than 15 years building, maintaining, and growing websites for businesses in the United States, the Dominican Republic, and the Caribbean. Specialist in WordPress, technical SEO, e-commerce, and server administration. Today I work with artificial intelligence every day: AI agents, automation, and Vibe Coding to build faster, with better quality and lower cost. I turn ideas into working websites, online stores, and automated systems.</p>
+          </div>
+          <div class="cv-block">
+            <h3>Professional Experience</h3>
+            <div class="cv-job">
+              <h4>Senior Web Developer and Technical Lead — Dominican Cloud, USA / Dominican Republic — 2015 to Present</h4>
+              <ul>
+                <li>Built and maintain more than 50 websites for clients in the USA, Dominican Republic, and the Caribbean.</li>
+                <li>Increased average organic traffic by more than 400% with technical SEO.</li>
+                <li>Increased conversions by more than 150% with automated systems and AI.</li>
+                <li>Manage WordPress, WooCommerce, payments with Stripe and PayPal, email systems, security, backups, and performance.</li>
+                <li>Lead web projects from idea to launch: design, development, content, SEO, and maintenance.</li>
+              </ul>
+            </div>
+            <div class="cv-job">
+              <h4>Senior Digital Marketing and SEO Consultant — International clients, remote — 2010 to Present</h4>
+              <ul><li>SEO, digital marketing, and web consulting for international clients.</li><li>Local SEO, Google Business Profile, Google Ads, and Meta Ads.</li></ul>
+            </div>
+            <div class="cv-job">
+              <h4>Webmaster and Developer — Independent projects, Dominican Republic and USA — 2000 to 2015</h4>
+              <ul><li>Design, development, and maintenance of websites and digital platforms.</li></ul>
+            </div>
+          </div>
+          <div class="cv-block">
+            <h3>Artificial Intelligence, Automation, and Vibe Coding — Current Practice</h3>
+            <ul>
+              <li><strong>Vibe Coding:</strong> I describe the application in natural language, generate the code with AI, review it, test it, and deploy it. Faster development, without losing human control of quality and security.</li>
+              <li><strong>AI agents:</strong> I design and operate AI agents that help with content, customer service, web monitoring, and daily tasks.</li>
+              <li><strong>Automation harnesses on my own VPS:</strong> scheduled jobs, monitoring, automatic alerts, self-healing services, SSL renewal, and backups.</li>
+              <li><strong>AI tools in daily use:</strong> Claude, GPT-4, Gemini, Grok, and other models, plus RAG, chatbots, and AI-generated images and video.</li>
+              <li>I built and operate my own AI gateway and development platform to test models, prompts, and workflows before using them in production.</li>
+            </ul>
+          </div>
+          <div class="cv-block">
+            <h3>AI and Rapid-Creation Platforms I Use</h3>
+            <p class="chips"><span>Google Stitch</span><span>Google Flow (Veo)</span><span>NotebookLM</span><span>Google AI Studio</span><span>v0</span><span>Lovable</span><span>Framer</span><span>Relume</span><span>10Web AI Builder</span><span>ZipWP</span></p>
+            <h3 class="cv-h3">Agents and Harnesses I Operate</h3>
+            <p class="chips"><span>Muse AI</span><span>Google Antigravity</span><span>OpenClaw</span><span>Hermes Agent</span><span>Prime Agent</span><span>Pi</span><span>OpenCode</span><span>Grok Agent</span><span>DeepSeek</span><span>ChatGPT</span></p>
+          </div>
+          <div class="cv-block">
+            <h3>Technical Skills</h3>
+            <ul>
+              <li><strong>Web and CMS:</strong> WordPress, WooCommerce, HTML5, CSS3, JavaScript, PHP, Shopify, Elementor Pro, Crocoblock JetEngine, responsive design, APIs.</li>
+              <li><strong>SEO and marketing:</strong> Technical, on-page, off-page, and local SEO, GA4, Search Console, Schema, Core Web Vitals, Google Ads, Meta Ads, email marketing with Brevo.</li>
+              <li><strong>Servers, cloud, and publishing:</strong> Oracle Cloud VPS, HestiaCP, Hostinger, Nginx, PHP 8.3, MariaDB, Docker, DNS, SSL/TLS, CDN, Linux, Cloudflare, Netlify, GitHub.</li>
+              <li><strong>E-commerce and payments:</strong> WooCommerce, Shopify, Stripe, PayPal, Authorize.net.</li>
+              <li><strong>Design and organization:</strong> Photoshop, Illustrator, Canva, Figma, Midjourney, DALL-E 3, Stable Diffusion, Notion, Obsidian, Anytype, AppFlowy.</li>
+            </ul>
+          </div>
+          <div class="cv-two">
+            <div class="cv-block">
+              <h3>Education</h3>
+              <ul>
+                <li>High school diploma. Architecture studies at UTESA, advanced, incomplete.</li>
+                <li>Fine Arts with Rosy García, 1981. Professional Drawing, Modern School of Miami, 1985.</li>
+                <li>Digital Marketing 360 with AI emphasis, Madi Academy, 2024.</li>
+                <li>Continuous training in WordPress, advanced SEO, Google Analytics, AI, and automation.</li>
+              </ul>
+            </div>
+            <div class="cv-block">
+              <h3>Languages</h3>
+              <p>Spanish: native. English: functional, with technological support.</p>
+              <p class="cv-note">References available upon request.</p>
+            </div>
+          </div>
+        </article>
       </div>
     </section>
 
@@ -108,14 +335,20 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <div class="footer-brand">
-        <span class="brand-mark">DC</span>
-        <span class="brand-name">Dominican Cloud</span>
+        <picture>
+          <source srcset="assets/logo.webp" type="image/webp" />
+          <img src="assets/logo.png" alt="Logo Dominican Cloud" class="footer-logo" width="180" height="122" />
+        </picture>
+        <div>
+          <p class="footer-tag">Dominican Cloud</p>
+          <p class="footer-copy">&copy; 2026 Dominican Cloud. Portafolio público de trabajos realizados para clientes.</p>
+        </div>
       </div>
-      <p class="footer-copy">&copy; 2026 Dominican Cloud. Portafolio público de trabajos realizados para clientes.</p>
       <div class="footer-social">
         <a href="https://dominicancloud.com/" target="_blank" rel="noopener noreferrer">Web</a>
         <a href="mailto:dominicancloud@gmail.com">Email</a>
         <a href="https://github.com/dominicancloud" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/bolivarq" target="_blank" rel="noopener noreferrer">LinkedIn</a>
       </div>
     </div>
   </footer>
