@@ -11,7 +11,8 @@ document.addEventListener('DOMContentLoaded', async () => {
     projects = await res.json();
   } catch (e) {
     console.error('Error loading projects:', e);
-    grid.innerHTML = '<p class="empty-msg">No se pudo cargar el catálogo de proyectos.</p>';
+    grid.innerHTML = '<p class="empty-msg">No se pudo cargar el catálogo de proyectos. Revisa tu conexión y <button type="button" onclick="location.reload()" style="text-decoration:underline;background:none;border:0;color:inherit;font:inherit;cursor:pointer;padding:0">pulsa aquí para reintentarlo</button>.</p>';
+    if (countEl) countEl.textContent = 'El catálogo no se pudo cargar.';
     return;
   }
 
@@ -29,7 +30,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     }).join('');
 
     const thumbHtml = p.thumb
-      ? '<img src="' + esc(p.thumb) + '" alt="Vista previa de ' + esc(p.title) + '" loading="lazy" decoding="async" onerror="this.parentElement.classList.add(\'no-thumb\');this.remove();" />'
+      ? '<img src="' + esc(p.thumb) + '" alt="Vista previa de ' + esc(p.title) + '" width="640" height="360" loading="lazy" decoding="async" onerror="this.parentElement.classList.add(\'no-thumb\');this.remove();" />'
       : '<span class="proj-fallback-label">' + esc(p.domain) + '</span>';
 
     return [
@@ -130,12 +131,9 @@ document.addEventListener('DOMContentLoaded', async () => {
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
 
-  // Aparición suave de secciones y tarjetas
-  document.querySelectorAll('section').forEach((s) => s.classList.add('reveal'));
-  const io = new IntersectionObserver((entries) => {
-    entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); } });
-  }, { threshold: 0.08 });
-  document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
-
+  // Sin animación de aparición por scroll: en móvil la sección del
+  // catálogo es tan larga que el observador casi nunca llegaba al
+  // umbral y la sección quedaba invisible (opacity 0). El contenido
+  // debe verse siempre, sin depender de ningún observador.
   render();
 });

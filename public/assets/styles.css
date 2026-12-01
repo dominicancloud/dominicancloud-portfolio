@@ -206,10 +206,17 @@ a { color: inherit; }
 .proj-badge { position: absolute; top: 10px; right: 10px; padding: 4px 10px; border-radius: 999px; background: rgba(11,15,20,.85); backdrop-filter: blur(6px); color: var(--c-text); font-size: 11px; font-weight: 700; border: 1px solid rgba(255,255,255,.12); }
 .empty-msg { grid-column: 1 / -1; text-align: center; padding: 40px 20px; color: var(--c-muted); }
 
-/* Reveal */
-.reveal { opacity: 0; transform: translateY(18px); transition: opacity .6s ease, transform .6s ease; }
-.reveal.visible { opacity: 1; transform: none; }
-@media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; transition: none; } .logo-card { animation: none; } }
+/* Sin animación de aparición: el contenido nunca debe depender de
+   un observador para verse. La tarjeta del logo conserva su flotación
+   suave, desactivada si el usuario prefiere menos movimiento. */
+@media (prefers-reduced-motion: reduce) { .logo-card { animation: none; } }
+
+/* Tablet: 2 columnas de proyectos, héroe apilado */
+@media (max-width: 1024px) and (min-width: 769px) {
+  .grid { grid-template-columns: repeat(2, 1fr); }
+  .hero-inner { grid-template-columns: 1fr; gap: 36px; }
+  .hero-visual { max-width: 560px; }
+}
 
 /* Responsive */
 @media (max-width: 900px) {
@@ -224,7 +231,20 @@ a { color: inherit; }
   .nav-toggle { display: flex; }
   .hero { padding: 120px 0 40px; }
   .hero-stats { gap: 20px; }
+  .hero-actions .btn { width: 100%; text-align: center; margin-right: 0; margin-bottom: 8px; }
   .grid { grid-template-columns: 1fr; }
+  /* Filtros en fila con desplazamiento horizontal: no empujan el catálogo */
+  .catalog-toolbar { flex-direction: column; align-items: stretch; }
+  .catalog-toolbar .filters { flex-wrap: nowrap; overflow-x: auto; margin-bottom: 0; padding-bottom: 6px; -webkit-overflow-scrolling: touch; scrollbar-width: thin; }
+  .catalog-toolbar .filter-btn { flex: 0 0 auto; white-space: nowrap; }
+  .search-wrap { max-width: none; }
+  /* Miniatura siempre con proporción 16/9 en móvil, nunca colapsada */
+  .proj-thumb { height: auto; aspect-ratio: 16 / 9; }
+  .proj-thumb img { width: 100%; height: 100%; }
+  .proj-body { padding: 18px; }
   .cv-panel { padding: 22px; }
+  .cv-toolbar { flex-direction: column; align-items: stretch; }
+  .cv-downloads .btn { width: 100%; text-align: center; margin-right: 0; }
   .footer-brand { flex-direction: column; align-items: flex-start; }
+  .trust-strip { gap: 8px; }
 }
