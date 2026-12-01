@@ -122,6 +122,10 @@ a { color: inherit; }
 .btn-primary:hover { box-shadow: 0 12px 28px rgba(230,57,70,.45); }
 .btn-outline { border: 1px solid var(--c-border); color: var(--c-text); background: rgba(255,255,255,.03); }
 .btn-outline:hover { background: var(--c-surface); border-color: var(--c-blue); }
+/* Botón de WhatsApp: verde oficial, con icono de chat y el número visible. */
+.btn-whatsapp { background: linear-gradient(135deg, #25D366, #128C7E); color: #fff; box-shadow: 0 8px 22px rgba(37,211,102,.35); display: inline-flex; align-items: center; gap: 8px; }
+.btn-whatsapp:hover { box-shadow: 0 12px 28px rgba(37,211,102,.45); }
+.btn-whatsapp svg { flex: 0 0 auto; }
 
 /* Sections */
 .section-eyebrow { color: var(--c-primary); font-weight: 700; font-size: 13px; letter-spacing: .14em; text-transform: uppercase; margin: 0 0 8px; }
@@ -257,6 +261,7 @@ a { color: inherit; }
   .cv-panel { padding: 22px; }
   .cv-toolbar { flex-direction: column; align-items: stretch; }
   .cv-downloads .btn { width: 100%; text-align: center; margin-right: 0; }
+  .contacto-actions .btn { width: 100%; text-align: center; justify-content: center; margin-right: 0; margin-bottom: 8px; }
   .footer-brand { flex-direction: column; align-items: flex-start; }
   .trust-strip { gap: 8px; }
 }

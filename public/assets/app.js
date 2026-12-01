@@ -42,6 +42,7 @@ document.addEventListener('DOMContentLoaded', async () => {
       'resume.dl_es': 'Descargar PDF en español', 'resume.dl_en': 'Download PDF in English',
       'contact.title': '¿Listo para tu próximo proyecto?', 'contact.sub': 'Hablemos sobre tu sitio web, migración o aplicación a medida.',
       'contact.visit': 'Visitar DominicanCloud.com',
+      'contact.whatsapp': 'WhatsApp +1 (814) 300-8042',
       'footer.copy': '&copy; 2026 Dominican Cloud. Portafolio público de trabajos realizados para clientes.'
     },
     en: {
@@ -80,6 +81,7 @@ document.addEventListener('DOMContentLoaded', async () => {
       'resume.dl_es': 'Download Spanish PDF', 'resume.dl_en': 'Download PDF in English',
       'contact.title': 'Ready for your next project?', 'contact.sub': 'Let’s talk about your website, migration, or custom application.',
       'contact.visit': 'Visit DominicanCloud.com',
+      'contact.whatsapp': 'WhatsApp +1 (814) 300-8042',
       'footer.copy': '&copy; 2026 Dominican Cloud. Public portfolio of work done for clients.'
     }
   };
@@ -258,6 +260,14 @@ document.addEventListener('DOMContentLoaded', async () => {
     });
     document.querySelectorAll('.lang-btn').forEach((b) => b.classList.toggle('active', b.dataset.lang === currentLang));
     document.querySelectorAll('.lang-switch').forEach((sw) => sw.classList.toggle('lang-en', currentLang === 'en'));
+    // El botón de WhatsApp abre el chat con un mensaje ya escrito, en el idioma del sitio.
+    const wa = document.querySelector('.btn-whatsapp');
+    if (wa) {
+      const msg = currentLang === 'en'
+        ? 'Hi Bolívar, I saw your portfolio and want to talk about my project.'
+        : 'Hola Bolívar, vi tu portafolio y quiero hablar de mi proyecto.';
+      wa.href = 'https://wa.me/18143008042?text=' + encodeURIComponent(msg);
+    }
     document.querySelectorAll('.cv-lang-btn').forEach((b) => b.classList.toggle('active', b.dataset.cvLang === currentLang));
     if (cvEs) cvEs.hidden = currentLang !== 'es';
     if (cvEn) cvEn.hidden = currentLang !== 'en';
